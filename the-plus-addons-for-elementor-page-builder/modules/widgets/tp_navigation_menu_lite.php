@@ -2497,6 +2497,12 @@ class ThePlus_Navigation_Menu_Lite extends Plus_Widget_Base {
 						} elseif ( ! empty( $TypeMenu ) && $TypeMenu === 'custom' ) {
 							echo $this->tp_mega_menu( $settings );
 						} else {
+							// Editor-only hint: a missing or empty menu otherwise renders a blank header.
+							$menu_missing = $nav_menu ? 0 === (int) $nav_menu->count : ! has_nav_menu( 'default_navmenu' );
+							if ( $menu_missing && \Elementor\Plugin::$instance->editor->is_edit_mode() ) {
+								echo '<h3 class="theplus-posts-not-found">' . esc_html__( 'Menu not found or empty. Select a menu with items in the widget settings.', 'tpebl' ) . '</h3>';
+							}
+
 							wp_nav_menu( apply_filters( 'widget_nav_menu_args', $nav_menu_args, $nav_menu, $settings, '' ) );
 						}
 						?>

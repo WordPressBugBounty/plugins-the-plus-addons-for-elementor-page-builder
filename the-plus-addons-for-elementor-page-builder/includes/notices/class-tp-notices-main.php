@@ -201,11 +201,11 @@ if ( ! class_exists( 'Tp_Notices_Main' ) ) {
 			 */
 			if ( current_user_can( 'manage_options' ) && ( empty( $this->whitelabel['plugin_news'] ) || 'on' !== $this->whitelabel['plugin_news'] ) ) {
 
-				$check_license = $license_data ? $license_data['expires'] : '';
+				$check_license = ! empty( $license_data['expires'] ) ? $license_data['expires'] : '';
 
-				/** Black Friday sale: Free sites, and Pro sites without a lifetime licence */
+				/** Cyber Monday sale: Free sites, and Pro sites without a lifetime licence */
 				if ( ! defined( 'THEPLUS_VERSION' ) || empty( $check_license ) || 'lifetime' !== $check_license ) {
-					include L_THEPLUS_PATH . 'includes/notices/class-tp-bf-banner.php';
+					include L_THEPLUS_PATH . 'includes/notices/class-tp-cm-banner.php';
 				}
 
 				/** Install TPAE Pro notice*/
@@ -227,7 +227,7 @@ if ( ! class_exists( 'Tp_Notices_Main' ) ) {
 					/** License Expired*/
 					/** License will Expire in 1 Month*/
 					/** License will Expire in 1 Week*/
-					if ( ! empty( $license_data ) && 'lifetime' !== $license_data['expires'] ) {
+					if ( ! empty( $license_data['expires'] ) && 'lifetime' !== $license_data['expires'] ) {
 						include L_THEPLUS_PATH . 'includes/notices/class-tp-expired-license-notice.php';
 					}
 				}

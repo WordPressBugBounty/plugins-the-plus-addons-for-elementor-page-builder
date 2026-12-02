@@ -109,9 +109,6 @@ async function boot() {
 			description: 'Build and edit Elementor pages with The Plus Addons widgets.',
 			server,
 		} );
-
-		// eslint-disable-next-line no-console
-		console.log( 'TPAE Angie: registered ' + abilities.length + ' tools' );
 	} catch ( err ) {
 		// eslint-disable-next-line no-console
 		console.error( 'TPAE Angie: init failed', err );

@@ -74,6 +74,16 @@ return
 					),
 				),
 			),
+			'tp-cookie-notice'=> array(
+				'dependency' => array(
+					'css' => array(
+						$tpae_base . 'assets/css/main/cookie-notice/plus-cookie-notice.css',
+					),
+					'js'  => array(
+						$tpae_base . 'assets/js/main/cookie-notice/plus-cookie-notice.js',
+					),
+				),
+			),
 			'tp-ag-method-1'=> array(
 				'dependency' => array(
 					'css' => array(

@@ -30,6 +30,6 @@ if ( ! empty( $featured_image_url ) ) {
 ?>
 <div class="blog-featured-image">
 <span class="thumb-wrap">
-	<?php echo wp_kses_post( $featured_image ); ?>
+	<?php echo tp_kses_lazy_image( $featured_image ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped by tp_kses_lazy_image(). ?>
 </span>
 </div>

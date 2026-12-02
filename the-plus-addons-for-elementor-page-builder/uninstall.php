@@ -166,6 +166,8 @@ if ( ! function_exists( 'theplus_free_uninstall_site' ) ) {
 						OR option_name LIKE '\\_transient\\_tp\\_lottie\\_json\\_%' OR option_name LIKE '\\_transient\\_timeout\\_tp\\_lottie\\_json\\_%'
 						OR option_name LIKE '\\_transient\\_tp\\_review\\_api\\_%' OR option_name LIKE '\\_transient\\_timeout\\_tp\\_review\\_api\\_%'
 						OR option_name LIKE '\\_transient\\_tpae\\_rollback\\_version\\_%' OR option_name LIKE '\\_transient\\_timeout\\_tpae\\_rollback\\_version\\_%'
+						OR option_name LIKE '\\_transient\\_tpae\\_file\\_ver\\_%' OR option_name LIKE '\\_transient\\_timeout\\_tpae\\_file\\_ver\\_%'
+						OR option_name LIKE 'theplus\\_cleanup\\_sale\\_notices\\_%'
 						OR option_name = '_transient_tp_dashboard_overview' OR option_name = '_transient_timeout_tp_dashboard_overview'
 						OR option_name = '_transient_theplus_verify_trans_api_store' OR option_name = '_transient_timeout_theplus_verify_trans_api_store'
 						OR option_name = '_transient_theplus_verify_trans_licence' OR option_name = '_transient_timeout_theplus_verify_trans_licence'"

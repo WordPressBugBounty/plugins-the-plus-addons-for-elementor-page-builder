@@ -6,6 +6,11 @@ jQuery(document).ready(function( $ ) {
 			tp_sc_link_external = $(this).data('tp-sc-link-external');
 		/*Get Attributes*/
 
+		/* An empty link resolves to the current page, so the click would reload it. */
+		if (!String(tp_sc_link || '').trim()) {
+			return;
+		}
+
 		/*length*/
 		if ($(this).find('[data-tp-sc-link-add]').length == 0) {
 			/* Build the anchor as a node, never by pasting the URL into HTML:

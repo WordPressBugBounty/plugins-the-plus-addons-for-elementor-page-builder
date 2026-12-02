@@ -121,6 +121,17 @@ function tpae_elementor_mcp_deprecated_native_equivalent(string $slug): string
  */
 function tpae_elementor_mcp_register_ability(string $name, array $args)
 {
+    $mapped_name = tpae_elementor_mcp_map_ability_name($name);
+
+    // #C6: wp_abilities_api_init can fire this registration pass more than
+    // once in the same request (seen under WP-CLI, triggered by an MCP tool
+    // adapter calling wp_get_abilities() during init before our own pass
+    // runs). A duplicate wp_register_ability() call throws a core
+    // _doing_it_wrong notice, so skip it once the ability is already present.
+    if (function_exists('wp_has_ability') && wp_has_ability($mapped_name)) {
+        return function_exists('wp_get_ability') ? wp_get_ability($mapped_name) : null;
+    }
+
     if (isset($args['input_schema']) && is_array($args['input_schema'])) {
         $args['input_schema'] = tpae_elementor_mcp_sanitize_schema($args['input_schema']);
     }
@@ -164,7 +175,7 @@ function tpae_elementor_mcp_register_ability(string $name, array $args)
 
     $args['meta'] = $meta;
 
-    return wp_register_ability(tpae_elementor_mcp_map_ability_name($name), $args);
+    return wp_register_ability($mapped_name, $args);
 }
 
 /**

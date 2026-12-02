@@ -172,7 +172,7 @@
             EqualHeightlayout() {
                 var Equalcontainer = jQuery('.elementor-element[data-tp-equal-height-loadded]');
                 if( Equalcontainer.length > 0 ){
-                    EqualHeightsLoadded();
+                    if ( 'function' === typeof window.EqualHeightsLoadded ) { window.EqualHeightsLoadded(); }
                 }
             }
 

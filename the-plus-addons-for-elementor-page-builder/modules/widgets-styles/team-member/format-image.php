@@ -43,6 +43,6 @@ if ( 'repeater' === $selct_source ) {
 ?>
 
 <div class="team-profile">
-	<span class="thumb-wrap"><?php echo wp_kses_post( $featured_image ); ?></span>
+	<span class="thumb-wrap"><?php echo tp_kses_lazy_image( $featured_image ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped by tp_kses_lazy_image(). ?></span>
 	<div class="tp-image-overlay"></div>
 </div>

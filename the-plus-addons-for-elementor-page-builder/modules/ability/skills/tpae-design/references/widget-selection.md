@@ -22,6 +22,7 @@ Mapped to the live 160-ability roster (v6.5.2): 27 free widget abilities (`tpae/
 | Hover-reveal card | Hover Card (`tpae-hovercard`) |
 | Embed a social post | Social Embed (`tpae-social-embed`) |
 | Callout / alert / notice | Message Box (`tpae-messagebox`) |
+| Cookie consent banner (bar / corner box / modal) | Cookie Notice (`tpae-cookie-notice`) |
 | Animated stat / skill bar | Progress Bar (`tpae-progress-bar`) |
 
 **Navigation & page behavior**

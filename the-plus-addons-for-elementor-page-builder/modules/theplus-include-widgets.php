@@ -147,6 +147,7 @@ if ( ! class_exists( 'L_Theplus_Widgets_Include' ) ) {
 				'tp_accordion'            => '\TheplusAddons\Widgets\L_ThePlus_Accordion',
 				'tp_adv_text_block'       => '\TheplusAddons\Widgets\ThePlus_Adv_Text_Block',
 				'tp_age_gate'             => '\TheplusAddons\Widgets\ThePlus_Age_Gate',
+				'tp_cookie_notice'        => '\TheplusAddons\Widgets\ThePlus_Cookie_Notice',
 				'tp_blockquote'           => '\TheplusAddons\Widgets\ThePlus_Block_Quote',
 				'tp_blog_listout'         => '\TheplusAddons\Widgets\L_ThePlus_Blog_ListOut',
 				'tp_breadcrumbs_bar'      => '\TheplusAddons\Widgets\L_ThePlus_Breadcrumbs_Bar',

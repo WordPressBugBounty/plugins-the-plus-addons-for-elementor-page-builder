@@ -96,6 +96,13 @@ if ( ! class_exists( 'Tp_Widget_Show' ) ) {
 					'tag'      => 'free',
 				),
 				array(
+					'name'     => 'tp_cookie_notice',
+					'title'    => __( 'Cookie Notice', 'tpebl' ),
+					'icon'    => 'tpae-editor-logo theplus-i-shield',
+					'demo_url'  => 'https://theplusaddons.com/',
+					'tag'      => 'free',
+				),
+				array(
 					'name'     => 'tp_blockquote',
 					'title'    => __( 'Blockquote', 'tpebl' ),
 					'icon'    => 'tpae-editor-logo theplus-i-blockquote',

@@ -25,6 +25,7 @@ class L_Plus_Library {
 			'tp_smooth_scroll'        => 'tp-smooth-scroll',
 			'tp_accordion'            => 'tp-accordion',
 			'tp_age_gate'             => 'tp-age-gate',
+			'tp_cookie_notice'        => 'tp-cookie-notice',
 			'tp_adv_text_block'       => 'tp-adv-text-block',
 			'tp_blockquote'           => 'tp-blockquote',
 			'tp_blog_listout'         => 'tp-blog-listout',
@@ -209,6 +210,10 @@ class L_Plus_Library {
 			$merge[] = 'tp-ag-method-1';
 			$merge[] = 'tp-ag-method-2';
 			$merge[] = 'tp-ag-method-3';
+		}
+
+		if ( in_array( 'tp-cookie-notice', $elements ) ) {
+			$merge[] = 'tp-cookie-notice';
 		}
 
 		if ( in_array( 'tp-blockquote', $elements ) ) {

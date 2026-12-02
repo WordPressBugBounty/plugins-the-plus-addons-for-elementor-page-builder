@@ -82,6 +82,20 @@
 				<field type="Age Gate: Error Message" editor_type="VISUAL">age_gate_wrong_message</field>
 			</fields>
 		</widget>
+		<widget name="tp-cookie-notice">
+			<conditions>
+				<condition key="widgetType">tp-cookie-notice</condition>
+			</conditions>
+			<fields>
+				<field type="Cookie Notice: Title" editor_type="LINE">title</field>
+				<field type="Cookie Notice: Message" editor_type="VISUAL">message</field>
+				<field type="Cookie Notice: Policy Link Text" editor_type="LINE">policy_text</field>
+				<field type="Cookie Notice: Policy Link" editor_type="LINK" key_of="policy_link">url</field>
+				<field type="Cookie Notice: Accept Button Text" editor_type="LINE">accept_text</field>
+				<field type="Cookie Notice: Decline Button Text" editor_type="LINE">decline_text</field>
+				<field type="Cookie Notice: Re-open Button Text" editor_type="LINE">reopen_text</field>
+			</fields>
+		</widget>
 		<widget name="tp-animated-service-boxes">
             <conditions>
                 <condition key="widgetType">tp-animated-service-boxes</condition>

@@ -44,6 +44,7 @@ if ( ! class_exists( 'Tpae_Hooks' ) ) {
 		public $all_widgets = array(
 			'tp_accordion',
 			'tp_age_gate',
+			'tp_cookie_notice',
 			'tp_audio_player',
 			'tp_blockquote',
 			'tp_button',

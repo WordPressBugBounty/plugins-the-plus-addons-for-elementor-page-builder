@@ -737,3 +737,8 @@
 .theplus-i-wrapper-link:before {
   content: "\e9a6";
 }
+
+/* Cookie Notice: the dashboard derives this class from the widget name; reuses the shield glyph. */
+.theplus-i-cookie-notice:before {
+  content: "\e923";
+}

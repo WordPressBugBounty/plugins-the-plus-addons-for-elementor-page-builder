@@ -114,6 +114,21 @@ if ( ! class_exists( 'Posimyth_Tracker_Base' ) ) {
 			add_action( 'admin_init', array( static::class, 'register_privacy_policy_content' ) );
 			add_action( 'admin_init', array( static::class, 'maybe_catchup_heartbeat' ) );
 
+			// Deferred to 'init' rather than scheduled here directly: wp_schedule_event() runs the
+			// 'cron_schedules' filter synchronously, and init() itself runs on 'plugins_loaded' (see the
+			// product bootstrap files). Firing that filter before WordPress's own 'init' action is what
+			// triggered core's "translation loaded too early" notice whenever another active plugin's
+			// cron_schedules callback (e.g. one that names its own custom interval) translates a string —
+			// our code was never the one doing the early translating, just the one firing the filter early.
+			add_action( 'init', array( static::class, 'maybe_schedule_heartbeat' ) );
+		}
+
+		/**
+		 * Schedules the weekly heartbeat, once per install.
+		 *
+		 * Hooked on 'init' by init() — see the note there on why this must not run any earlier.
+		 */
+		public static function maybe_schedule_heartbeat(): void {
 			// One heartbeat per INSTALL, not per blog (A6): on a network-activated multisite this
 			// scheduled a weekly event on every single blog — N crons and N pings for one install.
 			// The network reports once, from the main site.

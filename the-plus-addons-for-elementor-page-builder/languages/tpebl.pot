@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: The Plus Addons for Elementor 6.6.1\n"
+"Project-Id-Version: The Plus Addons for Elementor 6.6.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/the-plus-addons-for-elementor-page-builder\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-13T10:46:10+00:00\n"
+"POT-Creation-Date: 2026-11-30T10:59:41+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: tpebl\n"
@@ -57,7 +57,7 @@ msgid "The rollback could not be completed. Please try again."
 msgstr ""
 
 #: includes/admin/dashboard/class-tpae-dashboard-ajax.php:927
-#: includes/admin/tpae-hooks/class-tpae-hooks.php:654
+#: includes/admin/tpae-hooks/class-tpae-hooks.php:655
 #: includes/notices/class-tp-wdkit-preview-popup.php:185
 #: includes/preset/class-wdkit-preset.php:152
 #: widgets_loader.php:375
@@ -521,51 +521,51 @@ msgstr ""
 msgid "Already Done"
 msgstr ""
 
-#: includes/notices/class-tp-bf-banner.php:166
+#: includes/notices/class-tp-cm-banner.php:164
 msgid "Skip Multiple Plugin Subscriptions. Upgrade To The Plus Addons For Elementor Pro At 40% OFF"
 msgstr ""
 
-#: includes/notices/class-tp-bf-banner.php:167
-msgid "Our Black Friday sale is live! Upgrade this season and get up to 40% OFF on the Pro version."
+#: includes/notices/class-tp-cm-banner.php:165
+msgid "Our Cyber Monday sale is live! Upgrade this season and get up to 40% OFF on the Pro version."
 msgstr ""
 
-#: includes/notices/class-tp-bf-banner.php:168
+#: includes/notices/class-tp-cm-banner.php:166
 msgid "Get offer"
 msgstr ""
 
-#: includes/notices/class-tp-bf-banner.php:176
-msgid "Black Friday 40% OFF, Upgrade To The Lifetime Unlimited Sites Plan And Save $120 Today"
+#: includes/notices/class-tp-cm-banner.php:174
+msgid "Cyber Monday 40% OFF, Upgrade To The Lifetime Unlimited Sites Plan And Save $120 Today"
 msgstr ""
 
-#: includes/notices/class-tp-bf-banner.php:177
+#: includes/notices/class-tp-cm-banner.php:175
 msgid "Upgrade now to the Lifetime plan for unlimited sites, continuous plugin updates, lifetime premium support and much more at an unbeatable price."
 msgstr ""
 
-#: includes/notices/class-tp-bf-banner.php:178
+#: includes/notices/class-tp-cm-banner.php:176
 #: build/index.js:8
 msgid "Upgrade now"
 msgstr ""
 
-#: includes/notices/class-tp-bf-banner.php:190
+#: includes/notices/class-tp-cm-banner.php:188
 msgid "1,000+ Elementor Templates"
 msgstr ""
 
-#: includes/notices/class-tp-bf-banner.php:191
+#: includes/notices/class-tp-cm-banner.php:189
 #: modules/widgets/theplus-profeatures.php:66
 #: build/index.js:3
 #: build/index.js:8
 msgid "120+ Elementor Widgets"
 msgstr ""
 
-#: includes/notices/class-tp-bf-banner.php:192
+#: includes/notices/class-tp-cm-banner.php:190
 msgid "Theme Builder for Elementor & Code Snippets"
 msgstr ""
 
-#: includes/notices/class-tp-bf-banner.php:193
+#: includes/notices/class-tp-cm-banner.php:191
 msgid "Trusted by 180K+ Users"
 msgstr ""
 
-#: includes/notices/class-tp-bf-banner.php:248
+#: includes/notices/class-tp-cm-banner.php:246
 msgid "You are not allowed to perform this action"
 msgstr ""
 
@@ -828,15 +828,15 @@ msgid "What is new in The Plus Addons for Elementor"
 msgstr ""
 
 #: includes/notices/class-tp-whats-new-notice.php:261
-msgid "Faster Pages with Lazy Load"
+msgid "A Smoother, More Secure Release"
 msgstr ""
 
 #: includes/notices/class-tp-whats-new-notice.php:264
-msgid "Images on the first screen now load right away, and the rest no longer shift the layout as they appear."
+msgid "This update fixes several rendering issues and strengthens two security checks across the plugin."
 msgstr ""
 
 #: includes/notices/class-tp-whats-new-notice.php:268
-msgid "Open Lazy Load Settings"
+msgid "Open Dashboard"
 msgstr ""
 
 #: includes/notices/class-tp-whats-new-notice.php:272
@@ -985,20 +985,20 @@ msgid "Submitting…"
 msgstr ""
 
 #. translators: %s: product name
-#: includes/posimyth-sdk/class-posimyth-tracker-base.php:183
+#: includes/posimyth-sdk/class-posimyth-tracker-base.php:198
 #, php-format
 msgid "%s can send non-sensitive information about this website to POSIMYTH Innovation (api.posimyth.com) to help diagnose conflicts and prioritise fixes. This is off by default, and while it is off nothing is collected or sent automatically."
 msgstr ""
 
-#: includes/posimyth-sdk/class-posimyth-tracker-base.php:187
+#: includes/posimyth-sdk/class-posimyth-tracker-base.php:202
 msgid "When enabled, the information sent is: the site URL, the plugin version, PHP / MySQL / WordPress versions, server software, timezone, locale, memory limit, maximum upload size, permalink structure, whether HTTPS / multisite / debug mode are on, the environment type, the number of registered users, the active theme and its version, the detected page builder, the list of active plugin folders and their count, which of the plugin's features are enabled and how often they are used, Pro/Free and licence status, and the install date. It is sent when the plugin is activated, when it is deactivated, and once a week in the background."
 msgstr ""
 
-#: includes/posimyth-sdk/class-posimyth-tracker-base.php:189
+#: includes/posimyth-sdk/class-posimyth-tracker-base.php:204
 msgid "There is one case where information is sent even while the setting is off: the feedback form shown when the plugin is deactivated. If an administrator fills it in and presses Submit, that submission is sent - the reason chosen, any comment typed, and the same non-sensitive setup information listed above - because pressing Submit is the consent for it. Choosing Skip, pressing Esc or clicking outside the form sends nothing at all."
 msgstr ""
 
-#: includes/posimyth-sdk/class-posimyth-tracker-base.php:191
+#: includes/posimyth-sdk/class-posimyth-tracker-base.php:206
 msgid "No post or page content, visitor data, user names or email addresses are included. The one exception is that same feedback form: if an administrator ticks \"I agree to be contacted via email\" there, the site administration email address is sent with the feedback so POSIMYTH can reply. That box is off by default."
 msgstr ""
 
@@ -1112,43 +1112,43 @@ msgstr ""
 msgid "No valid parts were requested for this skill."
 msgstr ""
 
-#: modules/ability/core-elementor/elementor-mcp-bridge.php:180
+#: modules/ability/core-elementor/elementor-mcp-bridge.php:191
 msgid "Empty URL."
 msgstr ""
 
-#: modules/ability/core-elementor/elementor-mcp-bridge.php:185
+#: modules/ability/core-elementor/elementor-mcp-bridge.php:196
 msgid "Malformed URL."
 msgstr ""
 
-#: modules/ability/core-elementor/elementor-mcp-bridge.php:190
+#: modules/ability/core-elementor/elementor-mcp-bridge.php:201
 msgid "Only http/https URLs are allowed."
 msgstr ""
 
-#: modules/ability/core-elementor/elementor-mcp-bridge.php:198
+#: modules/ability/core-elementor/elementor-mcp-bridge.php:209
 msgid "Blocked host."
 msgstr ""
 
-#: modules/ability/core-elementor/elementor-mcp-bridge.php:225
+#: modules/ability/core-elementor/elementor-mcp-bridge.php:236
 msgid "The host could not be resolved."
 msgstr ""
 
-#: modules/ability/core-elementor/elementor-mcp-bridge.php:234
+#: modules/ability/core-elementor/elementor-mcp-bridge.php:245
 msgid "URL resolves to a private or reserved IP range."
 msgstr ""
 
-#: modules/ability/core-elementor/elementor-mcp-bridge.php:264
+#: modules/ability/core-elementor/elementor-mcp-bridge.php:275
 msgid "Unsupported post type."
 msgstr ""
 
-#: modules/ability/core-elementor/elementor-mcp-bridge.php:268
+#: modules/ability/core-elementor/elementor-mcp-bridge.php:279
 msgid "Unsupported post status."
 msgstr ""
 
-#: modules/ability/core-elementor/elementor-mcp-bridge.php:274
+#: modules/ability/core-elementor/elementor-mcp-bridge.php:285
 msgid "The requested post type does not exist."
 msgstr ""
 
-#: modules/ability/core-elementor/elementor-mcp-bridge.php:278
+#: modules/ability/core-elementor/elementor-mcp-bridge.php:289
 msgid "You do not have permission to create this content."
 msgstr ""
 
@@ -1235,6 +1235,7 @@ msgstr ""
 #: modules/ability/widgets-ability/tp-carousel-anything.php:122
 #: modules/ability/widgets-ability/tp-clients-listout.php:121
 #: modules/ability/widgets-ability/tp-contact-form-7.php:35
+#: modules/ability/widgets-ability/tp-cookie-notice.php:38
 #: modules/ability/widgets-ability/tp-countdown.php:107
 #: modules/ability/widgets-ability/tp-dark-mode.php:69
 #: modules/ability/widgets-ability/tp-dynamic-categories.php:177
@@ -1307,6 +1308,7 @@ msgstr ""
 #: modules/ability/widgets-ability/tp-carousel-anything.php:219
 #: modules/ability/widgets-ability/tp-clients-listout.php:217
 #: modules/ability/widgets-ability/tp-contact-form-7.php:51
+#: modules/ability/widgets-ability/tp-cookie-notice.php:65
 #: modules/ability/widgets-ability/tp-countdown.php:199
 #: modules/ability/widgets-ability/tp-dark-mode.php:119
 #: modules/ability/widgets-ability/tp-dynamic-categories.php:320
@@ -2591,6 +2593,7 @@ msgstr ""
 #: modules/ability/widgets-ability/tp-carousel-anything.php:135
 #: modules/ability/widgets-ability/tp-clients-listout.php:134
 #: modules/ability/widgets-ability/tp-contact-form-7.php:41
+#: modules/ability/widgets-ability/tp-cookie-notice.php:44
 #: modules/ability/widgets-ability/tp-countdown.php:113
 #: modules/ability/widgets-ability/tp-dark-mode.php:75
 #: modules/ability/widgets-ability/tp-dynamic-categories.php:190
@@ -2644,6 +2647,7 @@ msgstr ""
 #: modules/ability/widgets-ability/tp-carousel-anything.php:140
 #: modules/ability/widgets-ability/tp-clients-listout.php:139
 #: modules/ability/widgets-ability/tp-contact-form-7.php:43
+#: modules/ability/widgets-ability/tp-cookie-notice.php:46
 #: modules/ability/widgets-ability/tp-countdown.php:115
 #: modules/ability/widgets-ability/tp-dark-mode.php:77
 #: modules/ability/widgets-ability/tp-dynamic-categories.php:195
@@ -2707,7 +2711,7 @@ msgid "The Plus Age Gate widget is not registered on this site."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-blockquote.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:100
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:107
 #: modules/widgets/tp_blockquote.php:45
 #: build/index.js:1
 msgid "Blockquote"
@@ -2722,7 +2726,7 @@ msgid "The Plus Blockquote widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-blog-listout.php:10
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:359
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:366
 #: build/index.js:1
 msgid "Blog Listing"
 msgstr ""
@@ -2736,7 +2740,7 @@ msgid "The Plus Blog Listing widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-breadcrumbs-bar.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:114
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:121
 #: modules/widgets/tp_breadcrumbs_bar.php:49
 #: modules/widgets/tp_breadcrumbs_bar.php:98
 #: build/index.js:1
@@ -2752,7 +2756,7 @@ msgid "The Plus Breadcrumbs Bar widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-button.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:107
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:114
 #: modules/widgets/tp_age_gate.php:446
 #: modules/widgets/tp_blog_listout.php:1281
 #: modules/widgets/tp_button.php:49
@@ -2781,7 +2785,7 @@ msgid "The Plus Button widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-carousel-anything.php:10
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:128
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:135
 #: modules/widgets/tp_carousel_anything.php:51
 #: build/index.js:1
 msgid "Carousel Anything"
@@ -2804,7 +2808,7 @@ msgid "The Plus Clients widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-contact-form-7.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:408
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:415
 #: modules/widgets/tp_contact_form_7.php:49
 #: build/index.js:1
 msgid "Contact Form 7"
@@ -2816,6 +2820,21 @@ msgstr ""
 
 #: modules/ability/widgets-ability/tp-contact-form-7.php:37
 msgid "The Plus Contact Form 7 widget is not registered on this site."
+msgstr ""
+
+#: modules/ability/widgets-ability/tp-cookie-notice.php:6
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:100
+#: modules/widgets/tp_cookie_notice.php:51
+#: build/index.js:1
+msgid "Cookie Notice"
+msgstr ""
+
+#: modules/ability/widgets-ability/tp-cookie-notice.php:7
+msgid "Adds the The Plus \"Cookie Notice\" widget (tp-cookie-notice) to an Elementor container. A first-party consent banner (bar, corner box or modal) with Notify or Opt-in mode. It stores the visitor choice in a cookie and exposes it to scripts; it is not a legal compliance guarantee."
+msgstr ""
+
+#: modules/ability/widgets-ability/tp-cookie-notice.php:40
+msgid "The Plus Cookie Notice widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-countdown.php:6
@@ -2832,7 +2851,7 @@ msgid "The Plus Countdown widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-dark-mode.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:142
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:149
 #: modules/widgets/tp_dark_mode.php:46
 #: modules/widgets/tp_social_embed.php:1378
 #: build/index.js:1
@@ -2849,7 +2868,7 @@ msgid "The Plus Dark Mode widget is not registered on this site."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-dynamic-categories.php:10
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:135
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:142
 #: modules/widgets/tp_dynamic_categories.php:55
 #: build/index.js:1
 msgid "Dynamic Categories"
@@ -2864,7 +2883,7 @@ msgid "The Plus Dynamic Categories widget is not registered on this site."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-everest-form.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:415
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:422
 #: modules/widgets/tp_everest_form.php:46
 #: modules/widgets/tp_everest_form.php:105
 #: build/index.js:1
@@ -2880,7 +2899,7 @@ msgid "The Plus Everest Form widget is not registered on this site."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-flip-box.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:317
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:324
 #: modules/widgets/tp_flip_box.php:51
 #: build/index.js:1
 msgid "Flip Box"
@@ -2907,7 +2926,7 @@ msgid "The Plus Gallery widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-gravity-form.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:429
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:436
 #: modules/widgets/tp_gravity_form.php:46
 #: modules/widgets/tp_gravity_form.php:105
 #: modules/widgets/tp_gravity_form.php:178
@@ -2940,7 +2959,7 @@ msgid "post_id, parent_id, and select_icon_list are required."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-heading-animation.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:310
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:317
 #: modules/widgets/tp_heading_animation.php:43
 #: build/index.js:1
 msgid "Heading Animation"
@@ -2955,7 +2974,7 @@ msgid "The Plus Heading Animation widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-heading-title.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:149
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:156
 #: modules/widgets/tp_heading_title.php:41
 #: modules/widgets/tp_heading_title.php:319
 #: build/index.js:1
@@ -2971,7 +2990,7 @@ msgid "The Plus Heading Title widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-hovercard.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:324
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:331
 #: modules/widgets/tp_hovercard.php:50
 #: modules/widgets/tp_hovercard.php:103
 #: build/index.js:1
@@ -2987,7 +3006,7 @@ msgid "The Plus Hover Card widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-icon.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:163
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:170
 #: modules/widgets/tp_accordion.php:845
 #: modules/widgets/tp_age_gate.php:464
 #: modules/widgets/tp_age_gate.php:528
@@ -3040,7 +3059,7 @@ msgid "The Plus Icon widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-info-box.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:156
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:163
 #: modules/widgets/tp_info_box.php:54
 #: build/index.js:1
 msgid "Info Box"
@@ -3055,7 +3074,7 @@ msgid "The Plus Info Box widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-meeting-scheduler.php:10
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:436
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:443
 #: modules/widgets/tp_meeting_scheduler.php:41
 #: modules/widgets/tp_meeting_scheduler.php:91
 #: build/index.js:1
@@ -3075,7 +3094,7 @@ msgid "post_id, parent_id, and scheduler_select are required."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-messagebox.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:170
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:177
 #: modules/widgets/tp_messagebox.php:50
 #: build/index.js:1
 msgid "Message Box"
@@ -3095,7 +3114,7 @@ msgstr ""
 
 #: modules/ability/widgets-ability/tp-navigation-menu-lite.php:10
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:226
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:609
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:616
 #: modules/widgets/tp_navigation_menu_lite.php:892
 #: build/index.js:1
 msgid "Navigation Menu"
@@ -3110,7 +3129,7 @@ msgid "The Plus Navigation Menu widget is not registered on this site."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-ninja-form.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:443
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:450
 #: modules/widgets/tp_ninja_form.php:45
 #: modules/widgets/tp_ninja_form.php:100
 #: build/index.js:1
@@ -3126,7 +3145,7 @@ msgid "The Plus Ninja Form widget is not registered on this site."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-number-counter.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:177
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:184
 #: modules/widgets/tp_number_counter.php:47
 #: build/index.js:1
 msgid "Number Counter"
@@ -3141,7 +3160,7 @@ msgid "The Plus Number Counter widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-page-scroll.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:303
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:310
 #: modules/widgets/tp_page_scroll.php:46
 #: modules/widgets/tp_page_scroll.php:89
 #: build/index.js:1
@@ -3169,7 +3188,7 @@ msgid "The Plus Plus Form widget is not registered on this site."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-post-author.php:10
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:226
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:233
 #: modules/widgets/tp_post_author.php:46
 #: modules/widgets/tp_post_author.php:97
 #: modules/widgets/tp_post_meta.php:1049
@@ -3186,7 +3205,7 @@ msgid "The Plus Post Author widget is not registered on this site."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-post-comment.php:10
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:233
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:240
 #: modules/widgets/tp_post_comment.php:54
 #: modules/widgets/tp_post_meta.php:1252
 #: modules/widgets/tp_post_meta.php:1259
@@ -3204,7 +3223,7 @@ msgstr ""
 
 #: modules/ability/widgets-ability/tp-post-content.php:6
 #: modules/extensions/dynamic-tag/tags/text/post-content.php:36
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:205
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:212
 #: modules/widgets/tp_post_content.php:51
 #: build/index.js:1
 msgid "Post Content"
@@ -3220,7 +3239,7 @@ msgstr ""
 
 #: modules/ability/widgets-ability/tp-post-featured-image.php:10
 #: modules/extensions/dynamic-tag/tags/image/post-featured-image.php:36
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:212
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:219
 #: modules/widgets/tp_post_featured_image.php:43
 #: build/index.js:1
 msgid "Post Featured Image"
@@ -3235,7 +3254,7 @@ msgid "The Plus Post Featured Image widget is not registered on this site."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-post-meta.php:10
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:240
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:247
 #: modules/widgets/tp_post_meta.php:46
 #: modules/widgets/tp_post_meta.php:97
 #: build/index.js:1
@@ -3264,7 +3283,7 @@ msgstr ""
 
 #: modules/ability/widgets-ability/tp-post-title.php:6
 #: modules/extensions/dynamic-tag/tags/text/post-title.php:36
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:191
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:198
 #: modules/widgets/tp_post_navigation.php:566
 #: modules/widgets/tp_post_title.php:46
 #: build/index.js:1
@@ -3281,7 +3300,7 @@ msgid "The Plus Post Title widget is not registered on this site."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-pricing-table.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:198
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:205
 #: modules/widgets/tp_pricing_table.php:52
 #: build/index.js:1
 msgid "Pricing Table"
@@ -3296,7 +3315,7 @@ msgid "The Plus Pricing Table widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-process-steps.php:10
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:338
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:345
 #: build/index.js:1
 msgid "Process Steps"
 msgstr ""
@@ -3310,7 +3329,7 @@ msgid "The Plus Process Steps widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-progress-bar.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:184
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:191
 #: modules/widgets/tp_progress_bar.php:47
 #: modules/widgets/tp_progress_bar.php:118
 #: modules/widgets/tp_progress_bar.php:1083
@@ -3327,7 +3346,7 @@ msgid "The Plus Progress Bar widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-scroll-navigation.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:345
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:352
 #: modules/widgets/tp_scroll_navigation.php:46
 #: modules/widgets/tp_scroll_navigation.php:95
 #: build/index.js:1
@@ -3343,7 +3362,7 @@ msgid "The Plus Scroll Navigation widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-smooth-scroll.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:331
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:338
 #: modules/widgets/tp_smooth_scroll.php:47
 #: build/index.js:1
 msgid "Smooth Scroll"
@@ -3358,7 +3377,7 @@ msgid "The Plus Smooth Scroll widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-social-embed.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:394
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:401
 #: modules/widgets/tp_social_embed.php:45
 #: build/index.js:1
 msgid "Social Embed"
@@ -3373,7 +3392,7 @@ msgid "The Plus Social Embed widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-social-icon.php:10
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:401
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:408
 #: modules/widgets/tp_social_icon.php:49
 #: modules/widgets/tp_team_member_listout.php:901
 #: build/index.js:1
@@ -3401,7 +3420,7 @@ msgid "The Plus Style List widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-switcher.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:352
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:359
 #: modules/widgets/tp_dark_mode.php:512
 #: modules/widgets/tp_dark_mode.php:662
 #: modules/widgets/tp_switcher.php:50
@@ -3418,7 +3437,7 @@ msgid "The Plus Switcher widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-syntax-highlighter.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:254
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:261
 #: modules/widgets/tp_syntax_highlighter.php:50
 #: build/index.js:1
 msgid "Syntax Highlighter"
@@ -3433,7 +3452,7 @@ msgid "The Plus Syntax Highlighter widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-table.php:6
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:261
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:268
 #: modules/widgets/tp_table.php:52
 #: modules/widgets/tp_table.php:98
 #: build/index.js:1
@@ -3474,7 +3493,7 @@ msgid "The Plus Team Member widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-testimonial-listout.php:10
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:387
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:394
 #: modules/widgets/tp_testimonial_listout.php:75
 #: build/index.js:1
 #: build/index.js:6
@@ -3490,7 +3509,7 @@ msgid "The Plus Testimonial widget is not registered."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-text-block.php:10
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:275
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:282
 #: modules/widgets/tp_adv_text_block.php:42
 #: build/index.js:1
 msgid "Text Block"
@@ -3527,7 +3546,7 @@ msgid "Failed to encode Elementor data."
 msgstr ""
 
 #: modules/ability/widgets-ability/tp-video-player.php:10
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:282
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:289
 #: modules/widgets/tp_video_player.php:50
 #: build/index.js:1
 msgid "Video Player"
@@ -3702,8 +3721,8 @@ msgstr ""
 #: modules/widgets/tp_accordion.php:1839
 #: modules/widgets/tp_carousel_anything.php:1214
 #: modules/widgets/tp_carousel_anything.php:1234
-#: modules/widgets/tp_navigation_menu_lite.php:2558
-#: modules/widgets/tp_navigation_menu_lite.php:2738
+#: modules/widgets/tp_navigation_menu_lite.php:2564
+#: modules/widgets/tp_navigation_menu_lite.php:2744
 #: modules/widgets/tp_page_scroll.php:1133
 #: modules/widgets/tp_switcher.php:1799
 #: modules/widgets/tp_switcher.php:1820
@@ -3789,6 +3808,7 @@ msgstr ""
 #: modules/widgets/tp_button.php:790
 #: modules/widgets/tp_button.php:1041
 #: modules/widgets/tp_clients_listout.php:730
+#: modules/widgets/tp_cookie_notice.php:374
 #: modules/widgets/tp_countdown.php:445
 #: modules/widgets/tp_countdown.php:797
 #: modules/widgets/tp_flip_box.php:273
@@ -4117,11 +4137,13 @@ msgstr ""
 
 #: modules/extensions/animation/class-tpae-gsap-controller.php:276
 #: modules/extensions/global-control/class-tp-basic-global-controller.php:121
+#: modules/widgets/tp_cookie_notice.php:375
 msgid "Fade"
 msgstr ""
 
 #: modules/extensions/animation/class-tpae-gsap-controller.php:277
 #: modules/extensions/global-control/class-tp-basic-global-controller.php:122
+#: modules/widgets/tp_cookie_notice.php:376
 msgid "Slide"
 msgstr ""
 
@@ -4938,6 +4960,8 @@ msgstr ""
 #: modules/widgets/tp_breadcrumbs_bar.php:1077
 #: modules/widgets/tp_breadcrumbs_bar.php:1221
 #: modules/widgets/tp_contact_form_7.php:2067
+#: modules/widgets/tp_cookie_notice.php:548
+#: modules/widgets/tp_cookie_notice.php:576
 #: modules/widgets/tp_dark_mode.php:337
 #: modules/widgets/tp_dark_mode.php:984
 #: modules/widgets/tp_dynamic_categories.php:977
@@ -5588,7 +5612,7 @@ msgstr ""
 
 #: modules/extensions/dynamic-tag/tags/image/site-logo.php:37
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:286
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:669
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:676
 #: build/index.js:1
 msgid "Site Logo"
 msgstr ""
@@ -5783,6 +5807,8 @@ msgstr ""
 #: modules/widgets/tp_blog_listout.php:3206
 #: modules/widgets/tp_carousel_anything.php:125
 #: modules/widgets/tp_clients_listout.php:638
+#: modules/widgets/tp_cookie_notice.php:138
+#: modules/widgets/tp_cookie_notice.php:531
 #: modules/widgets/tp_dynamic_categories.php:657
 #: modules/widgets/tp_flip_box.php:247
 #: modules/widgets/tp_gallery_listout.php:696
@@ -6218,6 +6244,8 @@ msgstr ""
 #: modules/widgets/tp_contact_form_7.php:1559
 #: modules/widgets/tp_contact_form_7.php:1833
 #: modules/widgets/tp_contact_form_7.php:2038
+#: modules/widgets/tp_cookie_notice.php:429
+#: modules/widgets/tp_cookie_notice.php:626
 #: modules/widgets/tp_countdown.php:549
 #: modules/widgets/tp_countdown.php:1633
 #: modules/widgets/tp_dynamic_categories.php:740
@@ -6356,6 +6384,9 @@ msgstr ""
 #: modules/widgets/tp_contact_form_7.php:1645
 #: modules/widgets/tp_contact_form_7.php:1870
 #: modules/widgets/tp_contact_form_7.php:1895
+#: modules/widgets/tp_cookie_notice.php:656
+#: modules/widgets/tp_cookie_notice.php:703
+#: modules/widgets/tp_cookie_notice.php:750
 #: modules/widgets/tp_countdown.php:614
 #: modules/widgets/tp_countdown.php:661
 #: modules/widgets/tp_countdown.php:707
@@ -6948,6 +6979,8 @@ msgstr ""
 #: modules/widgets/tp_contact_form_7.php:1983
 #: modules/widgets/tp_contact_form_7.php:2016
 #: modules/widgets/tp_contact_form_7.php:2093
+#: modules/widgets/tp_cookie_notice.php:476
+#: modules/widgets/tp_cookie_notice.php:637
 #: modules/widgets/tp_countdown.php:832
 #: modules/widgets/tp_countdown.php:1231
 #: modules/widgets/tp_countdown.php:1283
@@ -7788,6 +7821,7 @@ msgstr ""
 #: modules/widgets/tp_button.php:1271
 #: modules/widgets/tp_button.php:1311
 #: modules/widgets/tp_button.php:1338
+#: modules/widgets/tp_cookie_notice.php:294
 #: modules/widgets/tp_dark_mode.php:408
 #: modules/widgets/tp_dark_mode.php:447
 #: modules/widgets/tp_dynamic_categories.php:2352
@@ -7823,6 +7857,7 @@ msgstr ""
 #: modules/widgets/tp_button.php:1272
 #: modules/widgets/tp_button.php:1312
 #: modules/widgets/tp_button.php:1339
+#: modules/widgets/tp_cookie_notice.php:295
 #: modules/widgets/tp_dark_mode.php:409
 #: modules/widgets/tp_dark_mode.php:448
 #: modules/widgets/tp_dynamic_categories.php:2353
@@ -8238,7 +8273,7 @@ msgstr ""
 #: modules/widgets/tp_accordion.php:1800
 #: modules/widgets/tp_accordion.php:1826
 #: modules/widgets/tp_carousel_anything.php:1221
-#: modules/widgets/tp_navigation_menu_lite.php:2742
+#: modules/widgets/tp_navigation_menu_lite.php:2748
 #: modules/widgets/tp_page_scroll.php:1141
 #: modules/widgets/tp_tabs_tours.php:2282
 #: build/index.js:8
@@ -8434,6 +8469,7 @@ msgstr ""
 #: modules/helper-function.php:528
 #: modules/helper-function.php:636
 #: modules/widgets/tp_adv_text_block.php:477
+#: modules/widgets/tp_cookie_notice.php:359
 #: modules/widgets/tp_heading_title.php:769
 #: modules/widgets/tp_heading_title.php:1183
 #: modules/widgets/tp_hovercard.php:1496
@@ -8447,6 +8483,7 @@ msgstr ""
 #: modules/helper-function.php:529
 #: modules/helper-function.php:638
 #: modules/widgets/tp_adv_text_block.php:479
+#: modules/widgets/tp_cookie_notice.php:360
 #: modules/widgets/tp_heading_title.php:771
 #: modules/widgets/tp_heading_title.php:1185
 #: modules/widgets/tp_hovercard.php:1498
@@ -8768,90 +8805,90 @@ msgid "You do not have permission to do this."
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:76
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:459
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:466
 #: build/index.js:1
 msgid "Audio Player"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:82
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:465
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:472
 #: build/index.js:1
 msgid "Advanced Typography"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:88
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:471
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:478
 #: build/index.js:1
 msgid "Advanced Buttons"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:94
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:477
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:484
 #: build/index.js:1
 msgid "Advertisement Banner"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:100
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:483
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:490
 #: build/index.js:1
 msgid "Animated Service Boxes"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:106
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:489
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:496
 #: build/index.js:1
 msgid "Before After"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:112
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:495
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:502
 #: build/index.js:1
 msgid "Dynamic Smart Showcase"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:118
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:501
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:508
 #: build/index.js:1
 msgid "LottieFiles Animation"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:124
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:507
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:514
 #: build/index.js:1
 msgid "Carousel Remote"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:130
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:513
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:520
 msgid "Image Cascading"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:136
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:519
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:526
 #: build/index.js:1
 msgid "Chart"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:142
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:525
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:532
 #: build/index.js:1
 msgid "Circle Menu"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:148
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:531
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:538
 #: build/index.js:1
 msgid "Coupon Code"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:154
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:537
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:544
 #: build/index.js:1
 msgid "Draw SVG"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:160
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:543
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:550
 #: build/index.js:1
 msgid "Dynamic Listing"
 msgstr ""
@@ -8861,13 +8898,13 @@ msgid "Custom Field"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:172
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:555
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:562
 #: build/index.js:1
 msgid "Dynamic Device"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:178
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:561
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:568
 #: modules/widgets/tp_social_embed.php:130
 #: modules/widgets/tp_social_embed.php:2271
 #: build/index.js:1
@@ -8875,30 +8912,30 @@ msgid "Google Map"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:184
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:567
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:574
 #: build/index.js:1
 msgid "Hotspot"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:190
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:573
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:580
 #: build/index.js:1
 msgid "Horizontal Scroll"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:196
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:579
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:586
 #: build/index.js:1
 msgid "Creative Image"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:202
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:585
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:592
 msgid "MailChimp"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:208
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:591
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:598
 #: modules/widgets/tp_navigation_menu_lite.php:987
 #: modules/widgets/tp_navigation_menu_lite.php:1891
 #: build/index.js:1
@@ -8906,67 +8943,67 @@ msgid "Mobile Menu"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:214
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:597
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:604
 #: build/index.js:1
 msgid "Morphing Layouts"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:220
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:603
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:610
 #: build/index.js:1
 msgid "Mouse Cursor"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:232
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:615
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:622
 #: build/index.js:1
 msgid "Popup Builder / Off Canvas"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:238
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:621
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:628
 #: build/index.js:1
 #: build/index.js:6
 msgid "Pre Loader"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:244
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:627
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:634
 #: build/index.js:1
 msgid "Pricing List"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:250
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:633
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:640
 #: build/index.js:1
 msgid "Product Listing"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:256
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:639
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:646
 #: build/index.js:1
 msgid "Protected Content"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:262
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:645
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:652
 #: build/index.js:1
 msgid "Row Background"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:268
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:651
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:658
 #: build/index.js:1
 msgid "Scroll Sequence"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:274
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:657
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:664
 msgid "Search Filter"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:280
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:663
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:670
 #: modules/widgets/tp_accordion.php:635
 #: modules/widgets/tp_header_extras.php:112
 #: build/index.js:1
@@ -8974,192 +9011,192 @@ msgid "Search Bar"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:292
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:675
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:682
 #: build/index.js:1
 msgid "Advanced Separators"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:298
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:681
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:688
 #: build/index.js:1
 msgid "Social Feed"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:304
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:687
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:694
 #: build/index.js:1
 msgid "Social Reviews"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:310
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:693
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:700
 #: build/index.js:1
 msgid "Social Sharing"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:316
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:699
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:706
 msgid "Table of Content"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:322
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:705
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:712
 #: modules/widgets/tp_social_embed.php:752
 #: build/index.js:1
 msgid "Timeline"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:328
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:711
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:718
 #: build/index.js:1
 msgid "Unfold"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:334
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:717
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:724
 #: build/index.js:1
 msgid "Woo Cart"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:340
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:723
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:730
 #: build/index.js:1
 msgid "Woo Checkout"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:346
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:729
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:736
 #: build/index.js:1
 msgid "Woo Compare"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:352
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:735
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:742
 msgid "Woo Quickview"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:358
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:741
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:748
 #: build/index.js:1
 msgid "Woo Multi Step"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:364
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:747
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:754
 #: build/index.js:1
 msgid "Woo My Account"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:370
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:753
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:760
 #: build/index.js:1
 msgid "Woo Order Track"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:376
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:759
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:766
 #: build/index.js:1
 msgid "Woo Single Basic"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:382
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:765
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:772
 msgid "Woo Single Image"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:388
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:771
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:778
 #: build/index.js:1
 msgid "Woo Single Pricing"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:394
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:777
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:784
 #: build/index.js:1
 msgid "Woo Single Tabs"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:400
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:783
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:790
 #: build/index.js:1
 msgid "Woo Thank You"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:406
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:789
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:796
 #: build/index.js:1
 msgid "Woo Wishlist"
 msgstr ""
 
 #: modules/widget-promotion/tp-widget-promotion/class-tp-widget-promotion.php:412
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:795
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:802
 msgid "WP Login Register"
 msgstr ""
 
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:121
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:128
 #: build/index.js:1
 msgid "Count Down"
 msgstr ""
 
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:219
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:226
 #: modules/widgets/tp_post_navigation.php:48
 #: build/index.js:1
 msgid "Post Prev/Next"
 msgstr ""
 
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:247
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:254
 #: modules/widgets/tp_pricing_table.php:504
 #: build/index.js:1
 msgid "Stylish List"
 msgstr ""
 
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:264
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:271
 #: build/index.js:1
 msgid "freemium"
 msgstr ""
 
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:268
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:275
 #: modules/widgets/tp_tabs_tours.php:48
 #: build/index.js:1
 msgid "Tabs/Tours"
 msgstr ""
 
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:289
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:296
 #: modules/widgets/tp_header_extras.php:46
 #: build/index.js:1
 msgid "Header Meta Content"
 msgstr ""
 
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:296
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:303
 #: modules/widgets/tp_navigation_menu_lite.php:48
 #: build/index.js:1
 msgid "Navigation Menu Lite"
 msgstr ""
 
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:366
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:373
 #: build/index.js:1
 msgid "Clients Listing"
 msgstr ""
 
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:373
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:380
 #: modules/widgets/tp_gallery_listout.php:56
 #: build/index.js:1
 msgid "Gallery Listing"
 msgstr ""
 
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:380
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:387
 #: modules/widgets/tp_team_member_listout.php:64
 #: build/index.js:1
 msgid "Team Member Listing"
 msgstr ""
 
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:422
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:429
 #: modules/widgets/tp_plus_form.php:51
 #: build/index.js:1
 msgid "Form"
 msgstr ""
 
-#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:450
+#: modules/widget-promotion/tp-widgets-show/class-tp-widget-show.php:457
 #: build/index.js:1
 msgid "WP Forms"
 msgstr ""
@@ -9291,6 +9328,7 @@ msgstr ""
 #: modules/widgets/tp_breadcrumbs_bar.php:178
 #: modules/widgets/tp_carousel_anything.php:96
 #: modules/widgets/tp_contact_form_7.php:107
+#: modules/widgets/tp_cookie_notice.php:103
 #: modules/widgets/tp_dynamic_categories.php:282
 #: modules/widgets/tp_flip_box.php:143
 #: modules/widgets/tp_gallery_listout.php:253
@@ -9484,6 +9522,10 @@ msgstr ""
 #: modules/widgets/tp_contact_form_7.php:1401
 #: modules/widgets/tp_contact_form_7.php:1675
 #: modules/widgets/tp_contact_form_7.php:1917
+#: modules/widgets/tp_cookie_notice.php:140
+#: modules/widgets/tp_cookie_notice.php:173
+#: modules/widgets/tp_cookie_notice.php:332
+#: modules/widgets/tp_cookie_notice.php:386
 #: modules/widgets/tp_countdown.php:237
 #: modules/widgets/tp_countdown.php:247
 #: modules/widgets/tp_countdown.php:258
@@ -9805,6 +9847,10 @@ msgstr ""
 #: modules/widgets/tp_contact_form_7.php:1402
 #: modules/widgets/tp_contact_form_7.php:1676
 #: modules/widgets/tp_contact_form_7.php:1918
+#: modules/widgets/tp_cookie_notice.php:141
+#: modules/widgets/tp_cookie_notice.php:174
+#: modules/widgets/tp_cookie_notice.php:333
+#: modules/widgets/tp_cookie_notice.php:387
 #: modules/widgets/tp_countdown.php:238
 #: modules/widgets/tp_countdown.php:248
 #: modules/widgets/tp_countdown.php:259
@@ -11051,7 +11097,7 @@ msgstr ""
 #: modules/widgets/tp_accordion.php:1801
 #: modules/widgets/tp_accordion.php:1827
 #: modules/widgets/tp_carousel_anything.php:1222
-#: modules/widgets/tp_navigation_menu_lite.php:2743
+#: modules/widgets/tp_navigation_menu_lite.php:2749
 #: modules/widgets/tp_page_scroll.php:1142
 #: modules/widgets/tp_switcher.php:1807
 #: modules/widgets/tp_switcher.php:1848
@@ -11063,8 +11109,8 @@ msgstr ""
 #: modules/widgets/tp_accordion.php:1839
 #: modules/widgets/tp_carousel_anything.php:1214
 #: modules/widgets/tp_carousel_anything.php:1234
-#: modules/widgets/tp_navigation_menu_lite.php:2558
-#: modules/widgets/tp_navigation_menu_lite.php:2738
+#: modules/widgets/tp_navigation_menu_lite.php:2564
+#: modules/widgets/tp_navigation_menu_lite.php:2744
 #: modules/widgets/tp_page_scroll.php:1133
 #: modules/widgets/tp_switcher.php:1799
 #: modules/widgets/tp_switcher.php:1820
@@ -11081,8 +11127,8 @@ msgstr ""
 #: modules/widgets/tp_accordion.php:1839
 #: modules/widgets/tp_carousel_anything.php:1214
 #: modules/widgets/tp_carousel_anything.php:1234
-#: modules/widgets/tp_navigation_menu_lite.php:2558
-#: modules/widgets/tp_navigation_menu_lite.php:2738
+#: modules/widgets/tp_navigation_menu_lite.php:2564
+#: modules/widgets/tp_navigation_menu_lite.php:2744
 #: modules/widgets/tp_page_scroll.php:1133
 #: modules/widgets/tp_switcher.php:1799
 #: modules/widgets/tp_switcher.php:1820
@@ -11605,6 +11651,7 @@ msgstr ""
 #: modules/widgets/tp_button.php:100
 #: modules/widgets/tp_clients_listout.php:105
 #: modules/widgets/tp_clients_listout.php:130
+#: modules/widgets/tp_cookie_notice.php:110
 #: modules/widgets/tp_countdown.php:95
 #: modules/widgets/tp_dark_mode.php:96
 #: modules/widgets/tp_dynamic_categories.php:109
@@ -11740,6 +11787,7 @@ msgstr ""
 #: modules/widgets/tp_blockquote.php:312
 #: modules/widgets/tp_blog_listout.php:1412
 #: modules/widgets/tp_button.php:231
+#: modules/widgets/tp_cookie_notice.php:524
 #: modules/widgets/tp_flip_box.php:561
 #: modules/widgets/tp_hovercard.php:240
 #: modules/widgets/tp_hovercard.php:261
@@ -11845,6 +11893,9 @@ msgstr ""
 #: modules/widgets/tp_blockquote.php:1759
 #: modules/widgets/tp_blog_listout.php:2211
 #: modules/widgets/tp_breadcrumbs_bar.php:1304
+#: modules/widgets/tp_cookie_notice.php:666
+#: modules/widgets/tp_cookie_notice.php:713
+#: modules/widgets/tp_cookie_notice.php:760
 #: modules/widgets/tp_countdown.php:691
 #: modules/widgets/tp_countdown.php:737
 #: modules/widgets/tp_countdown.php:782
@@ -11906,6 +11957,7 @@ msgstr ""
 
 #: modules/widgets/tp_age_gate.php:702
 #: modules/widgets/tp_blog_listout.php:3568
+#: modules/widgets/tp_cookie_notice.php:494
 #: modules/widgets/tp_post_featured_image.php:353
 #: modules/widgets/tp_post_featured_image.php:394
 #: modules/widgets/tp_process_steps.php:1108
@@ -13208,6 +13260,7 @@ msgid "bottom"
 msgstr ""
 
 #: modules/widgets/tp_blog_listout.php:2066
+#: modules/widgets/tp_cookie_notice.php:405
 #: modules/widgets/tp_everest_form.php:1208
 #: modules/widgets/tp_gravity_form.php:1773
 #: modules/widgets/tp_heading_title.php:1545
@@ -14679,6 +14732,214 @@ msgstr ""
 
 #: modules/widgets/tp_contact_form_7.php:2278
 msgid "No contact forms found"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:114
+msgid "Bar - Bottom"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:115
+msgid "Bar - Top"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:116
+msgid "Box - Bottom Left"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:117
+msgid "Box - Bottom Right"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:118
+msgid "Modal - Centered"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:125
+msgid "Mode"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:129
+msgid "Notify (Accept only)"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:130
+msgid "Opt-in (Accept / Decline)"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:132
+msgid "Notify shows one Accept button. Opt-in adds a Decline button so visitors can refuse."
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:149
+msgid "Title Text"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:151
+msgid "We use cookies"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:163
+#: modules/widgets/tp_cookie_notice.php:558
+#: modules/widgets/tp_plus_form.php:506
+#: modules/widgets/tp_plus_form.php:902
+msgid "Message"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:165
+msgid "We use cookies to improve your experience on this site. You can accept or manage your choice at any time."
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:171
+msgid "Policy Link"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:182
+msgid "Policy Link Text"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:184
+msgid "Cookie Policy"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:196
+msgid "Policy Link URL"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:212
+msgid "Accept Button Text"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:214
+#: modules/widgets/tp_cookie_notice.php:650
+msgid "Accept"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:224
+msgid "Decline Button Text"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:226
+#: modules/widgets/tp_cookie_notice.php:697
+msgid "Decline"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:239
+msgid "This widget shows a notice and remembers the visitor's choice. It does not scan cookies, block scripts on its own or guarantee legal compliance. Check the rules that apply to your site."
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:250
+msgid "Behavior"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:257
+msgid "Cookie Name"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:260
+msgid "Letters, numbers, dash and underscore only. The name always starts with \"tp_\"."
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:269
+msgid "Remember Choice (Days)"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:275
+msgid "0 keeps the choice for the browser session only."
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:281
+msgid "Show After (Seconds)"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:292
+msgid "Accept On Scroll"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:297
+msgid "Counts scrolling as acceptance. Many privacy rules do not accept this as consent, so leave it off unless you are sure it fits your case."
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:307
+msgid "Scroll Distance (%)"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:330
+msgid "Re-open Button"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:341
+msgid "Re-open Button Text"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:343
+msgid "Cookie settings"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:355
+msgid "Re-open Button Position"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:370
+msgid "Entrance Animation"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:384
+msgid "Show In Editor"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:389
+msgid "Shows the banner inline in the editor so it never covers the page. Visitors always see the fixed banner."
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:398
+msgid "Banner"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:440
+msgid "Offset From Edge"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:508
+#: modules/widgets/tp_hovercard.php:911
+msgid "Z-Index"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:586
+msgid "Link Color"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:596
+msgid "Link Hover Color"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:609
+msgid "Buttons"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:676
+#: modules/widgets/tp_cookie_notice.php:723
+#: modules/widgets/tp_pricing_table.php:2623
+#: modules/widgets/tp_pricing_table.php:2674
+msgid "Hover Text Color"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:686
+#: modules/widgets/tp_cookie_notice.php:733
+#: modules/widgets/tp_post_navigation.php:1031
+msgid "Hover Background"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:744
+msgid "Re-open"
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:797
+msgid "Cookie Notice is hidden in the editor. Turn on \"Show In Editor\" in the Behavior section to preview it."
+msgstr ""
+
+#: modules/widgets/tp_cookie_notice.php:855
+#: modules/widgets/tp_cookie_notice.php:866
+msgid "Cookie notice"
 msgstr ""
 
 #: modules/widgets/tp_countdown.php:110
@@ -16991,10 +17252,6 @@ msgstr ""
 msgid "Min. Height"
 msgstr ""
 
-#: modules/widgets/tp_hovercard.php:911
-msgid "Z-Index"
-msgstr ""
-
 #: modules/widgets/tp_hovercard.php:927
 msgid "Control the stacking order of the hover card."
 msgstr ""
@@ -17783,11 +18040,15 @@ msgstr ""
 msgid "Site Navigation"
 msgstr ""
 
-#: modules/widgets/tp_navigation_menu_lite.php:2525
+#: modules/widgets/tp_navigation_menu_lite.php:2503
+msgid "Menu not found or empty. Select a menu with items in the widget settings."
+msgstr ""
+
+#: modules/widgets/tp_navigation_menu_lite.php:2531
 msgid "Toggle navigation"
 msgstr ""
 
-#: modules/widgets/tp_navigation_menu_lite.php:2647
+#: modules/widgets/tp_navigation_menu_lite.php:2653
 msgid "icon_img"
 msgstr ""
 
@@ -18332,11 +18593,6 @@ msgstr ""
 msgid "Enter your Subject"
 msgstr ""
 
-#: modules/widgets/tp_plus_form.php:506
-#: modules/widgets/tp_plus_form.php:902
-msgid "Message"
-msgstr ""
-
 #: modules/widgets/tp_plus_form.php:507
 msgid "Share why you are contacting"
 msgstr ""
@@ -18862,27 +19118,19 @@ msgstr ""
 msgid "Button Typography"
 msgstr ""
 
-#. translators: 1: Leave reply text, 2: Parent comment author name
-#. translators: 1: product, 2: version
-#: modules/widgets/tp_post_comment.php:1472
-#: build/index.js:3
-#, php-format,js-format
-msgid "%1$s %2$s"
-msgstr ""
-
 #. Translators: %1$s is replaced with the opening <a> tag, and %2$s is replaced with the closing </a> tag.
-#: modules/widgets/tp_post_comment.php:1481
+#: modules/widgets/tp_post_comment.php:1485
 #, php-format
 msgid "You must be %1$slogged in%2$s to post a comment."
 msgstr ""
 
 #. Translators: %1$s is replaced with the user's display name, %2$s is replaced with the opening <a> tag for the user profile link, %3$s is replaced with the closing </a> tag for the user profile link, %4$s is replaced with the opening <a> tag for the logout link, and %5$s is replaced with the closing </a> tag for the logout link.
-#: modules/widgets/tp_post_comment.php:1489
+#: modules/widgets/tp_post_comment.php:1493
 #, php-format
 msgid "Logged in as %1$s%2$s. %3$sLog out?%4$s"
 msgstr ""
 
-#: modules/widgets/tp_post_comment.php:1493
+#: modules/widgets/tp_post_comment.php:1497
 msgid "Log out of this account"
 msgstr ""
 
@@ -19271,10 +19519,6 @@ msgstr ""
 msgid "Normal Background"
 msgstr ""
 
-#: modules/widgets/tp_post_navigation.php:1031
-msgid "Hover Background"
-msgstr ""
-
 #: modules/widgets/tp_post_navigation.php:1095
 msgid "Icon "
 msgstr ""
@@ -19588,11 +19832,6 @@ msgstr ""
 
 #: modules/widgets/tp_pricing_table.php:2548
 msgid "Border Top Color"
-msgstr ""
-
-#: modules/widgets/tp_pricing_table.php:2623
-#: modules/widgets/tp_pricing_table.php:2674
-msgid "Hover Text Color"
 msgstr ""
 
 #: modules/widgets/tp_pricing_table.php:2730
@@ -24219,6 +24458,12 @@ msgstr ""
 #: build/index.js:3
 #, js-format
 msgid "by %s"
+msgstr ""
+
+#. translators: 1: product, 2: version
+#: build/index.js:3
+#, js-format
+msgid "%1$s %2$s"
 msgstr ""
 
 #. translators: %s: WordPress version

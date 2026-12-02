@@ -439,6 +439,84 @@ if ( ! function_exists( 'tp_get_image_rander' ) ) {
 	}
 }
 
+if ( ! function_exists( 'tp_kses_lazy_image' ) ) {
+	/**
+	 * Sanitise the markup tp_get_image_rander() returns.
+	 *
+	 * wp_kses_post() drops the `data:` protocol, which broke the blur placeholder in
+	 * `src` (it became a relative URL and a 404 per image), and it drops `<noscript>`,
+	 * which printed the JavaScript-off copy as a second live image. Use this for that
+	 * output only: it keeps the post tags, adds `<noscript>` and allows `data:`.
+	 *
+	 * @since 6.6.2
+	 *
+	 * @param string $html Image markup from tp_get_image_rander().
+	 * @return string
+	 */
+	function tp_kses_lazy_image( $html ) {
+		$allowed = wp_kses_allowed_html( 'post' );
+
+		$allowed['noscript'] = array();
+
+		$allowed['img'] = array_merge(
+			isset( $allowed['img'] ) ? $allowed['img'] : array(),
+			array(
+				'src'      => true,
+				'srcset'   => true,
+				'sizes'    => true,
+				'loading'  => true,
+				'decoding' => true,
+			)
+		);
+
+		/*
+		 * WP_HTML_Tag_Processor is WP 6.2+. On older WordPress keep the plain protocol
+		 * list: the blur placeholder is lost there (as it was before 6.6.2) but
+		 * `data:` is never allowed on any attribute.
+		 */
+		if ( ! class_exists( 'WP_HTML_Tag_Processor' ) ) {
+			return wp_kses( $html, $allowed );
+		}
+
+		$html = wp_kses( $html, $allowed, array_merge( wp_allowed_protocols(), array( 'data' ) ) );
+
+		/*
+		 * kses applies the protocol list to every URL attribute, so `data:` would also
+		 * be accepted on a link href and similar. Strip it everywhere except the one
+		 * place the blur placeholder needs it: an image `src` holding an image data URI.
+		 */
+		$tags = new WP_HTML_Tag_Processor( $html );
+
+		while ( $tags->next_tag() ) {
+			$is_img = ( 'IMG' === $tags->get_tag() );
+
+			foreach ( (array) $tags->get_attribute_names_with_prefix( '' ) as $attr_name ) {
+				$value = $tags->get_attribute( $attr_name );
+
+				if ( ! is_string( $value ) ) {
+					continue;
+				}
+
+				$has_data_uri = ( 'srcset' === $attr_name )
+					? (bool) preg_match( '/(?:^|,)\s*data:/i', $value )
+					: (bool) preg_match( '/^\s*data:/i', $value );
+
+				if ( ! $has_data_uri ) {
+					continue;
+				}
+
+				if ( $is_img && 'src' === $attr_name && preg_match( '#^\s*data:image/(?:png|gif|jpe?g|webp|avif|svg\+xml)[;,]#i', $value ) ) {
+					continue;
+				}
+
+				$tags->remove_attribute( $attr_name );
+			}
+		}
+
+		return $tags->get_updated_html();
+	}
+}
+
 if ( ! function_exists( 'tp_lazyload_above_the_fold' ) ) {
 	/**
 	 * Load the images WordPress treats as above the fold right away.

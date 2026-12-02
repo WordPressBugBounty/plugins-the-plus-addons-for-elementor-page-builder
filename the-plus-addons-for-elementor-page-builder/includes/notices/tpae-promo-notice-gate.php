@@ -25,7 +25,7 @@ if ( ! function_exists( 'tpae_promo_notice_allowed' ) ) {
 
 	/**
 	 * Whether the promotion $id may show on this site at all. With Pro active only the
-	 * review ask and the Black Friday sale are left (the sale offers Pro users the
+	 * review ask and the Cyber Monday sale are left (the sale offers Pro users the
 	 * Lifetime upgrade); UiChemy and Widget Recipes are not.
 	 *
 	 * @since 6.6.0
@@ -35,7 +35,7 @@ if ( ! function_exists( 'tpae_promo_notice_allowed' ) ) {
 	 * @return bool
 	 */
 	function tpae_promo_notice_allowed( $id ) {
-		return ! defined( 'THEPLUS_VERSION' ) || in_array( $id, array( 'ask-review', 'bf-sale' ), true );
+		return ! defined( 'THEPLUS_VERSION' ) || in_array( $id, array( 'ask-review', 'cm-sale' ), true );
 	}
 }
 

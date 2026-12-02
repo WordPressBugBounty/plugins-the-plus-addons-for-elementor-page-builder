@@ -20,6 +20,13 @@
 		EqualHeightsLoadded();
 	});
 
+	/**
+	 * Expose the recalculation globally. Tabs, Accordion, Switcher, Posts Listing and other
+	 * widgets call EqualHeightsLoadded() from their own files; inside this closure it was
+	 * unreachable and threw "EqualHeightsLoadded is not defined".
+	 */
+	window.EqualHeightsLoadded = EqualHeightsLoadded;
+
 	/**Equal Height*/
 	function EqualHeightsLoadded(){
 		var container = jQuery('.elementor-element[data-tp-equal-height-loadded]');

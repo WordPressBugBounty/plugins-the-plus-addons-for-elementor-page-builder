@@ -73,7 +73,6 @@ if ( ! class_exists( 'Tp_Notices_Remove' ) ) {
 		 * @since 6.5.7
 		 */
 		public function tp_delete_removed_notice_keys() {
-			delete_option( 'tpae_bfsale_notice_dismissed' );
 			delete_option( 'tpae_cmsale_notice_dismissed' );
 			delete_option( 'tpae_wintersale_notice_dismissed' );
 			delete_option( 'tpae_pluginfeatures_notice_dismissed' );

@@ -1450,15 +1450,21 @@ class ThePlus_Post_Comment extends Plus_Widget_Base {
 
 		$user_identity = $user->exists() ? $user->display_name : '';
 
-		$parent_id     = isset( $_GET['replytocom'] ) ? intval( $_GET['replytocom'] ) : 0;
-		$parent_author = '';
-
-		if ( $parent_id ) {
-			$parent_comment = get_comment( $parent_id );
-			if ( $parent_comment ) {
-				$parent_author = $parent_comment->comment_author;
-			}
-		}
+		/*
+		 * WordPress core hands 'title_reply_to' to comment_form_title(), which
+		 * uses it as a printf() FORMAT string and fills its %s with the linked
+		 * parent comment author itself (only for an approved comment on this
+		 * post, see _get_comment_reply_id()).
+		 *
+		 * The format string must therefore never contain user-controlled text.
+		 * Putting the parent comment author in it (even after esc_html(), which
+		 * leaves '%' untouched) let an unauthenticated commenter use printf
+		 * padding specifiers such as "%1$'<9s" in their author name to make
+		 * printf() print raw '<' characters after escaping: stored XSS via
+		 * ?replytocom=. Escape '%' in our own text and keep exactly one %s
+		 * placeholder for core.
+		 */
+		$reply_to_text = str_replace( '%', '%%', esc_html( $leave_txt ) ) . ' %s';
 
 		$btn_type_switch = ! empty( $settings['btn_type_switch'] ) ? $settings['btn_type_switch'] : 'basic';
 
@@ -1467,9 +1473,7 @@ class ThePlus_Post_Comment extends Plus_Widget_Base {
 			'class_form'           => 'comment-form',
 			'id_submit'            => 'submit',
 			'title_reply'          => esc_html( $post_title ),
-			// Translators: %s is replaced with the title of the post being replied to.
-			// 'title_reply_to'       => esc_html( $leave_txt ) . sprintf( esc_html__( 'Reply to %s', 'tpebl' ), esc_html( $post_title ) ),
-			'title_reply_to'       => $parent_id ? sprintf( /* translators: 1: Leave reply text, 2: Parent comment author name */ esc_html__( '%1$s %2$s', 'tpebl' ), esc_html( $leave_txt ), esc_html( $parent_author ) ) : esc_html( $leave_txt ),
+			'title_reply_to'       => $reply_to_text,
 
 			'cancel_reply_link'    => esc_html( $cancel_txt ),
 			'label_submit'         => esc_html( $btn_title ),
