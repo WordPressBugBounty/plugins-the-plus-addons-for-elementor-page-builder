@@ -4,7 +4,7 @@ Tags: elementor addons, elementor templates, mega menu, woocommerce, elementor w
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 6.6.2
+Stable tag: 6.6.3
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -561,6 +561,17 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 12. Unique 22+ Elementor Extensions
 
 == Changelog ==
+
+= 6.6.3 =
+Security : Carousel : Fixed a stored cross-site scripting issue reported by Patchstack
+Security : Post Comment : Comment text can no longer run shortcodes
+Security : Dynamic Tags : Private, draft and protected posts can no longer be read through dynamic tags
+Security : Abilities : Apply Template now checks that the user can read the chosen template
+Security : Query Control : Post title search in the editor now checks the user's permissions
+Improvement : Post Content, Post Excerpt, Post Title and Breadcrumbs : Shortcode brackets in post data are now escaped
+Improvement : Load More : Only public post types can be loaded
+Improvement : Hover Effect and Animation scripts : Values are now cleaned before they are used in styles
+Fix : Minor Bug Fixes & Performance Improvements
 
 = 6.6.2 =
 New : Cookie Notice : Show a cookie notice as a bar, a corner box or a pop-up, with Accept and Decline buttons, a link to your policy and a link to change the choice later

@@ -94,7 +94,7 @@ if ( ! class_exists( 'Tp_load_more' ) ) {
 			$post_type = isset( $load_attr['post_type'] ) ? sanitize_key( $load_attr['post_type'] ) : '';
 
 			$tp_pto = $post_type ? get_post_type_object( $post_type ) : null;
-			if ( ! $tp_pto || empty( $tp_pto->public ) ) {
+			if ( ! $tp_pto || empty( $tp_pto->public ) || 'elementor_library' === $tp_pto->name ) { // Templates are hidden in the widget's own post type list too.
 				wp_die( '', '', array( 'response' => 400 ) );
 			}
 

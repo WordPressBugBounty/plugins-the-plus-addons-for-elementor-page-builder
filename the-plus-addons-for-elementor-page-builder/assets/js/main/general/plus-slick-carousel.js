@@ -7,7 +7,7 @@
 			var carousel_elem = $scope.find('.list-carousel-slick').eq(0);
 				if (carousel_elem.length > 0) {
 					if(!carousel_elem.hasClass("done-carousel")){
-						theplus_carousel_list();
+						theplus_carousel_list( '', $scope );
 					}
 				}
 		}
@@ -18,9 +18,11 @@
 	});
 })(jQuery);
 
-function theplus_carousel_list(data_widget=''){	
+function theplus_carousel_list(data_widget='', $scope){	
 	var $ = jQuery;
-	$('.list-carousel-slick').each(function() {
+	// Only the carousel the widget printed, when Elementor says which widget is ready.
+	var $carousels = ( $scope && $scope.length ) ? $scope.find('.list-carousel-slick') : $('.list-carousel-slick');
+	$carousels.each(function() {
 		var $self = $(this);			
 		var $uid = $self.data("id");
 		var slide_speed = $self.data("slide_speed");
@@ -107,6 +109,8 @@ function theplus_carousel_list(data_widget=''){
 
 		if( !$(this).hasClass("done-carousel") ){
 			var $track = $('> .post-inner-loop',this);
+			// Slick merges a data-slick attribute over these args, and parses its arrows as HTML.
+			$track.removeAttr('data-slick').removeData('slick');
 			$track.slick(args);
 				setTimeout(function(){
 					$(".slick-dots.style-2 li").each(function(){

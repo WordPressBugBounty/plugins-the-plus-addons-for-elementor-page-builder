@@ -654,7 +654,7 @@ class ThePlus_Post_Title extends Plus_Widget_Base {
 					} elseif ( is_post_type_archive() ) {
 						$title = post_type_archive_title( '', false );
 					} elseif ( is_search() ) {
-						$title = get_search_query();
+						$title = str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), get_search_query() ); // Visitor input: no shortcodes. @since 6.6.3
 					}
 					return $title;
 				}

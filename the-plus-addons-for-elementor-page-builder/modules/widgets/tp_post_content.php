@@ -600,9 +600,14 @@ class ThePlus_Post_Content extends Plus_Widget_Base {
 							L_Theplus_Element_Load::elementor()->frontend->add_content_filter();
 
 							return;
-						} else {
-							$content = apply_filters( 'the_content', $content );
 						}
+						/*
+						 * get_builder_content() returns finished HTML. Running it through
+						 * 'the_content' again would expand shortcodes found in
+						 * visitor-supplied text (comments, form entries) a second time.
+						 *
+						 * @since 6.6.3
+						 */
 					}
 					L_Theplus_Element_Load::elementor()->editor->set_edit_mode( $editmode );
 

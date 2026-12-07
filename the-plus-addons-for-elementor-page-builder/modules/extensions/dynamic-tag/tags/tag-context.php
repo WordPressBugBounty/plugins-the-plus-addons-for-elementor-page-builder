@@ -39,14 +39,77 @@ if ( ! class_exists( 'L_ThePlus_Dynamic_Tag_Context' ) ) {
 			$post_id = absint( get_the_ID() );
 
 			if ( $post_id ) {
-				return $post_id;
+				return self::can_read_post( $post_id ) ? $post_id : 0;
 			}
 
-			if ( $allow_editor_fallback && ! empty( $_REQUEST['post_id'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- editor preview only, value is cast via absint().
-				return absint( wp_unslash( $_REQUEST['post_id'] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- editor preview only.
+			if ( $allow_editor_fallback ) {
+				return self::get_editor_post_id();
 			}
 
 			return 0;
+		}
+
+		/**
+		 * The post ID the Elementor editor sends with its render requests.
+		 *
+		 * Only honoured for a user who can edit that post, so a visitor cannot pick
+		 * which post the tags read by adding `post_id` to a frontend URL.
+		 *
+		 * @since 6.6.3
+		 *
+		 * @return int Post ID, or 0 when the request has none or the user cannot edit it.
+		 */
+		public static function get_editor_post_id(): int {
+
+			if ( empty( $_REQUEST['post_id'] ) || ! is_user_logged_in() ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read only, gated by edit_post below.
+				return 0;
+			}
+
+			$post_id = absint( wp_unslash( $_REQUEST['post_id'] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read only, gated by edit_post below.
+
+			if ( ! $post_id || ! current_user_can( 'edit_post', $post_id ) ) {
+				return 0;
+			}
+
+			return $post_id;
+		}
+
+		/**
+		 * Whether the current visitor may read a post.
+		 *
+		 * @since 6.6.3
+		 *
+		 * @param int $post_id Post ID.
+		 *
+		 * @return bool
+		 */
+		public static function can_read_post( int $post_id ): bool {
+
+			$post = get_post( $post_id );
+
+			if ( ! $post ) {
+				return false;
+			}
+
+			if ( is_post_publicly_viewable( $post ) ) {
+				return true;
+			}
+
+			return current_user_can( 'read_post', $post->ID );
+		}
+
+		/**
+		 * Whether a post's content must stay hidden behind its password form.
+		 *
+		 * @since 6.6.3
+		 *
+		 * @param int $post_id Post ID.
+		 *
+		 * @return bool
+		 */
+		public static function is_content_locked( int $post_id ): bool {
+
+			return post_password_required( $post_id ) && ! current_user_can( 'edit_post', $post_id );
 		}
 
 		/**

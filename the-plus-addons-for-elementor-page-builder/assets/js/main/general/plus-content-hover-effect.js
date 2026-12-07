@@ -4,7 +4,7 @@
 		if($('.content_hover_effect').length > 0){
 			$('.content_hover_effect').each(function () {
 				var $this=$(this);
-				var hover_uniqid = $this.data('hover_uniqid');
+				var hover_uniqid = String($this.data('hover_uniqid')||"").replace(/[^\w-]/g,"");
 				var hover_shadow = $this.data('hover_shadow');
 				/* The colour is pasted into a <style> tag, so anything that is not a plain CSS colour could close the tag and inject markup. */
 				if ( typeof hover_shadow !== 'string' || /[<>{};]/.test(hover_shadow) || ( window.CSS && CSS.supports && ! CSS.supports( 'color', hover_shadow ) ) ) {

@@ -61,6 +61,16 @@ class L_Theplus_Module {
 	 */
 	public function plus_get_filter_autocomplete( array $data ) {
 
+		/*
+		 * Elementor's ajax nonce is printed for every logged-in user, so it
+		 * is not an authorization check. Only editors may search content.
+		 *
+		 * @since 6.6.3
+		 */
+		if ( ! current_user_can( 'edit_posts' ) ) {
+			throw new \Exception( 'Access denied' );
+		}
+
 		if ( empty( $data['query_type'] ) || empty( $data['q'] ) ) {
 			throw new \Exception( 'Bad Request' );
 		}
@@ -91,8 +101,15 @@ class L_Theplus_Module {
 	protected function get_autocomplete_for_posts( $data ) {
 		$results = [];
 
+		$post_type = isset( $data['object_type'] ) ? $data['object_type'] : '';
+
+		/* Only 'any', the default type or a viewable post type. @since 6.6.3 */
+		if ( ! is_string( $post_type ) || ( '' !== $post_type && 'any' !== $post_type && ! is_post_type_viewable( $post_type ) ) ) {
+			return $results;
+		}
+
 		$query_params = [
-			'post_type' 		=> $data['object_type'],
+			'post_type' 		=> $post_type,
 			's' 				=> $data['q'],
 			'posts_per_page' 	=> -1,
 		];
@@ -104,6 +121,10 @@ class L_Theplus_Module {
 		$query = new \WP_Query( $query_params );
 
 		foreach ( $query->posts as $post ) {
+			if ( ! current_user_can( 'read_post', $post->ID ) ) {
+				continue;
+			}
+
 			$results[] = [
 				'id' 	=> $post->ID,
 				'text' 	=> $post->post_title,
@@ -299,6 +320,11 @@ class L_Theplus_Module {
 	 * @return array
 	 */
 	public function plus_get_control_value_titles( $request ) {
+		/* Editors only, see plus_get_filter_autocomplete(). @since 6.6.3 */
+		if ( ! current_user_can( 'edit_posts' ) ) {
+			return [];
+		}
+
 		/* Same dynamic-dispatch guard as plus_get_filter_autocomplete(). */
 		$query_type = isset( $request['query_type'] ) ? $request['query_type'] : '';
 		$callback   = ( is_string( $query_type ) && '' !== $query_type ) ? 'get_value_titles_for_' . $query_type : '';
@@ -327,6 +353,10 @@ class L_Theplus_Module {
 		] );
 
 		foreach ( $query->posts as $post ) {
+			if ( ! current_user_can( 'read_post', $post->ID ) ) {
+				continue;
+			}
+
 			$results[ $post->ID ] = $post->post_title;
 		}
 

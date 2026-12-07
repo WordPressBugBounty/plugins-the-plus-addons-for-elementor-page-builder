@@ -1715,7 +1715,7 @@ class L_ThePlus_Breadcrumbs_Bar extends Plus_Widget_Base {
 					$crumbs_output .= $before . sprintf( $text['category'], single_cat_title( '', false ) ) . $after;
 				}
 			} elseif ( is_search() ) {
-				$crumbs_output .= $before . sprintf( $text['search'], get_search_query() ) . $after;
+				$crumbs_output .= $before . sprintf( $text['search'], str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), get_search_query() ) ) . $after;
 			} elseif ( is_singular( 'topic' ) ) {
 				$post_type = get_post_type_object( get_post_type() );
 				printf( $link, $homeLink . '/forums/', ( $post_type && ! empty( $post_type->labels->singular_name ) ) ? $post_type->labels->singular_name : '' );

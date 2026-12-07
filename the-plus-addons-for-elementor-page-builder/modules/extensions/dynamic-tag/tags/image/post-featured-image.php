@@ -120,11 +120,11 @@ class ThePlus_Dynamic_Tag_Post_Featured_Image extends Data_Tag {
 		}
 
 		// Elementor editor / AJAX context fallback (e.g. dynamic CSS preview request).
-		if ( ! $post_id && ! empty( $_REQUEST['post_id'] ) ) {
-			$post_id = absint( $_REQUEST['post_id'] );
+		if ( ! $post_id && class_exists( 'L_ThePlus_Dynamic_Tag_Context' ) ) {
+			$post_id = L_ThePlus_Dynamic_Tag_Context::get_editor_post_id();
 		}
 
-		if ( ! $post_id ) {
+		if ( ! $post_id || ( class_exists( 'L_ThePlus_Dynamic_Tag_Context' ) && ! L_ThePlus_Dynamic_Tag_Context::can_read_post( $post_id ) ) ) {
 			return false;
 		}
 

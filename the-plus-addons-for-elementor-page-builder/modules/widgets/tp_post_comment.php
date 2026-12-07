@@ -1419,7 +1419,18 @@ class ThePlus_Post_Comment extends Plus_Widget_Base {
 					echo '<div class="comment-section-title">' . esc_html__( 'Comment', 'tpebl' ) . '</div>';
 			}
 				echo '<li>';
+
+			/*
+			 * Visitor-written comment text and author names end up inside the
+			 * Elementor page, which WordPress later runs through 'the_content'
+			 * (do_shortcode). Encode square brackets so a comment such as
+			 * "[some_shortcode ...]" is shown as text and never executed.
+			 *
+			 * @since 6.6.3
+			 */
+			ob_start();
 			wp_list_comments( $list_args, $comment );
+			echo str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), ob_get_clean() ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Output of wp_list_comments(), escaped by core.
 			echo '</ul>';
 		}
 				comment_form( $comment_args, $post_id );

@@ -114,7 +114,7 @@ class ThePlus_Dynamic_Tag_Post_Content extends Tag {
 
 		$post = get_post( $post_id );
 
-		if ( ! $post ) {
+		if ( ! $post || L_ThePlus_Dynamic_Tag_Context::is_content_locked( $post_id ) ) {
 			return;
 		}
 

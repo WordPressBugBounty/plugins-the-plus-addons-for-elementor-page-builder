@@ -108,6 +108,52 @@ class Tpae_Elementor_MCP_Template_Abilities {
 	}
 
 	/**
+	 * Permission check for apply-template.
+	 *
+	 * The destination needs edit rights, and the source template must be one the
+	 * user may copy from, so a template_id cannot pull another post's content.
+	 *
+	 * @since 6.6.3
+	 *
+	 * @param array|null $input The input data.
+	 * @return bool
+	 */
+	public function check_apply_template_permission( $input = null ): bool {
+		if ( ! $this->check_edit_permission( $input ) ) {
+			return false;
+		}
+
+		$template_id = absint( $input['template_id'] ?? 0 );
+
+		return ! $template_id || $this->can_use_template( $template_id );
+	}
+
+	/**
+	 * Whether the current user may copy a template's elements.
+	 *
+	 * Only Elementor library templates qualify: a published one without a
+	 * password, or any the user can edit.
+	 *
+	 * @since 6.6.3
+	 *
+	 * @param int $template_id Template post ID.
+	 * @return bool
+	 */
+	private function can_use_template( int $template_id ): bool {
+		$template = get_post( $template_id );
+
+		if ( ! $template || 'elementor_library' !== $template->post_type ) {
+			return false;
+		}
+
+		if ( current_user_can( 'edit_post', $template->ID ) ) {
+			return true;
+		}
+
+		return 'publish' === $template->post_status && '' === $template->post_password;
+	}
+
+	/**
 	 * Stricter permission check for creating/modifying site-wide Elementor Pro
 	 * templates (theme parts, popups) and their display conditions. These
 	 * entities affect the entire site, so require `edit_theme_options`.
@@ -295,7 +341,7 @@ class Tpae_Elementor_MCP_Template_Abilities {
 				'description'         => __( 'Applies a saved Elementor template to a page at a given position, inserting its elements with fresh IDs.', 'tpebl' ),
 				'category'            => 'tpae',
 				'execute_callback'    => array( $this, 'execute_apply_template' ),
-				'permission_callback' => array( $this, 'check_edit_permission' ),
+				'permission_callback' => array( $this, 'check_apply_template_permission' ),
 				'input_schema'        => array(
 					'type'       => 'object',
 					'properties' => array(
@@ -357,6 +403,10 @@ class Tpae_Elementor_MCP_Template_Abilities {
 
 		if ( ! $post_id || ! $template_id ) {
 			return new \WP_Error( 'missing_params', __( 'post_id and template_id are required.', 'tpebl' ) );
+		}
+
+		if ( ! current_user_can( 'edit_post', $post_id ) || ! $this->can_use_template( $template_id ) ) {
+			return new \WP_Error( 'forbidden_template', __( 'You are not allowed to apply this template.', 'tpebl' ), array( 'status' => 403 ) );
 		}
 
 		// Get the template elements.
