@@ -3,7 +3,7 @@
  * Plugin Name: The Plus Addons for Elementor
  * Plugin URI: https://theplusaddons.com/
  * Description: Highly Customisable 120+ Advanced Elementor Widgets & Extensions for Performance Driven Website.
- * Version: 6.6.3
+ * Version: 6.6.4
  * Author: POSIMYTH
  * Author URI: https://posimyth.com/
  * Requires at least: 6.0
@@ -22,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'L_THEPLUS_VERSION', '6.6.3' );
+define( 'L_THEPLUS_VERSION', '6.6.4' );
 
 /**
  * Minimum Elementor version.

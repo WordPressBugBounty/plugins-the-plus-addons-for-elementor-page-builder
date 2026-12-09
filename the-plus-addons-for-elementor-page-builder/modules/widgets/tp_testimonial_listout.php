@@ -2333,7 +2333,7 @@ class L_ThePlus_Testimonial_ListOut extends Plus_Widget_Base {
 			if ( ! empty( $testi_list ) ) {
 				$index = 1;
 				if ( 'style-1' === $style || 'style-2' === $style || 'style-4' === $style ) {
-					$output     .= '<div id="theplus-testimonial-post-list" class="testimonial-list ' . esc_attr( $uid ) . ' ' . esc_attr( $data_class ) . ' ' . esc_attr( $animated_class ) . '" ' . $layout_attr . ' ' . $data_attr . ' ' . $animation_attr . ' ' . $carousel_slider . ' dir=' . esc_attr( $carousel_direction ) . ' data-enable-isotope="1">';
+					$output     .= '<div id="theplus-testimonial-post-list" class="testimonial-list ' . esc_attr( $uid ) . ' ' . esc_attr( $data_class ) . ' ' . esc_attr( $animated_class ) . '" ' . $layout_attr . ' ' . $data_attr . ' ' . $animation_attr . ' ' . $carousel_slider . ( '' !== $carousel_direction ? ' dir="' . esc_attr( $carousel_direction ) . '"' : '' ) . ' data-enable-isotope="1">';
 						$output .= '<div class="tp-row post-inner-loop ' . esc_attr( $uid ) . ' ' . esc_attr( $content_alignment_4 ) . '">';
 					foreach ( $testi_list as $item ) {
 						$testi_author   = ! empty( $item['testiAuthor'] ) ? $item['testiAuthor'] : '';
@@ -2376,7 +2376,7 @@ class L_ThePlus_Testimonial_ListOut extends Plus_Widget_Base {
 		} elseif ( ! $query->have_posts() ) {
 				$output .= '<h3 class="theplus-posts-not-found">' . esc_html__( 'Posts not found', 'tpebl' ) . '</h3>';
 		} elseif ( 'style-1' === $style || 'style-2' === $style || 'style-4' === $style ) {
-			$output .= '<div id="theplus-testimonial-post-list" class="testimonial-list ' . esc_attr( $uid ) . ' ' . esc_attr( $data_class ) . ' ' . esc_attr( $animated_class ) . '" ' . $layout_attr . ' ' . $data_attr . ' ' . $animation_attr . ' ' . $carousel_slider . ' dir=' . esc_attr( $carousel_direction ) . ' data-enable-isotope="1">';
+			$output .= '<div id="theplus-testimonial-post-list" class="testimonial-list ' . esc_attr( $uid ) . ' ' . esc_attr( $data_class ) . ' ' . esc_attr( $animated_class ) . '" ' . $layout_attr . ' ' . $data_attr . ' ' . $animation_attr . ' ' . $carousel_slider . ( '' !== $carousel_direction ? ' dir="' . esc_attr( $carousel_direction ) . '"' : '' ) . ' data-enable-isotope="1">';
 
 			$output .= '<div class="tp-row post-inner-loop ' . esc_attr( $uid ) . ' ' . esc_attr( $content_alignment_4 ) . '">';
 

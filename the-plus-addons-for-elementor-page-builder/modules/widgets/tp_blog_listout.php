@@ -3214,11 +3214,11 @@ class L_ThePlus_Blog_ListOut extends Plus_Widget_Base {
 				'type'       => Controls_Manager::DIMENSIONS,
 				'size_units' => array( 'px', '%' ),
 				'selectors'  => array(
-					'{{WRAPPER}} #pt-plus-blog-post-list.blog-list.blog-style-1 .post-title, 
-					{{WRAPPER}} #pt-plus-blog-post-list.blog-list.blog-style-2 .post-title, 
+					'{{WRAPPER}} :is(#pt-plus-blog-post-list,.pt-plus-blog-post-list).blog-list.blog-style-1 .post-title, 
+					{{WRAPPER}} :is(#pt-plus-blog-post-list,.pt-plus-blog-post-list).blog-list.blog-style-2 .post-title, 
 					{{WRAPPER}} .blog-list.blog-style-3 h3.post-title, 
-					{{WRAPPER}} #pt-plus-blog-post-list.blog-list.blog-style-4 .post-title,
-					{{WRAPPER}} #pt-plus-blog-post-list.blog-list.blog-style-5 .post-title,
+					{{WRAPPER}} :is(#pt-plus-blog-post-list,.pt-plus-blog-post-list).blog-list.blog-style-4 .post-title,
+					{{WRAPPER}} :is(#pt-plus-blog-post-list,.pt-plus-blog-post-list).blog-list.blog-style-5 .post-title,
 					{{WRAPPER}} .blog-list .post-inner-loop .tpae-preset-title' => 'padding: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};',
 				),
 			)
@@ -4330,7 +4330,11 @@ class L_ThePlus_Blog_ListOut extends Plus_Widget_Base {
 				}
 			}
 
-			$output .= '<div id="pt-plus-blog-post-list" class="blog-list ' . esc_attr( $uid ) . ' ' . esc_attr( $data_class ) . ' ' . esc_attr( $animated_class ) . '" ' . $layout_attr . ' ' . $data_attr . ' ' . $animation_attr . ' data-enable-isotope="1">';
+			// An id must be unique, so only the first blog listing on the page keeps it. Styles match the class as well.
+			static $tp_blog_list_count = 0;
+			++$tp_blog_list_count;
+			$blog_list_id = ( 1 === $tp_blog_list_count ) ? ' id="pt-plus-blog-post-list"' : '';
+			$output .= '<div' . $blog_list_id . ' class="pt-plus-blog-post-list blog-list ' . esc_attr( $uid ) . ' ' . esc_attr( $data_class ) . ' ' . esc_attr( $animated_class ) . '" ' . $layout_attr . ' ' . $data_attr . ' ' . $animation_attr . ' data-enable-isotope="1">';
 
 			$output .= '<div id="' . esc_attr( $uid ) . '" class="tp-row post-inner-loop ' . esc_attr( $uid ) . ' ">';
 
@@ -4450,6 +4454,8 @@ class L_ThePlus_Blog_ListOut extends Plus_Widget_Base {
 			}
 
 			$loaded_posts_text = ! empty( $settings['loaded_posts_text'] ) ? $settings['loaded_posts_text'] : 'All done!';
+			/* translators: %d: number of posts just added to the listing, read out by screen readers. */
+			$tp_loaded_count_text = __( 'More posts loaded: %d.', 'tpebl' );
 			$tp_loading_text   = ! empty( $settings['tp_loading_text'] ) ? $settings['tp_loading_text'] : 'Loading...';
 
 			$data_loadkey = '';
@@ -4507,7 +4513,7 @@ class L_ThePlus_Blog_ListOut extends Plus_Widget_Base {
 						$output .= '<div class="ajax_load_more">';
 					}
 
-					$load_more_anchor_attr .= '" data-layout="' . esc_attr( $layout ) . '" data-offset-posts="' . esc_attr( $settings['post_offset'] ) . '" data-load-class="' . esc_attr( $uid ) . '" data-display_post="' . esc_attr( $settings['display_posts'] ) . '" data-post_load_more="' . esc_attr( $settings['load_more_post'] ) . '" data-loaded_posts="' . esc_attr( $loaded_posts_text ) . '" data-tp_loading_text="' . esc_attr( $tp_loading_text ) . '" data-page="1" data-total_page="' . esc_attr( $load_page ) . '" data-loadattr= \'' . $data_loadkey . '\'';
+					$load_more_anchor_attr .= '" data-layout="' . esc_attr( $layout ) . '" data-offset-posts="' . esc_attr( $settings['post_offset'] ) . '" data-load-class="' . esc_attr( $uid ) . '" data-display_post="' . esc_attr( $settings['display_posts'] ) . '" data-post_load_more="' . esc_attr( $settings['load_more_post'] ) . '" data-loaded_posts="' . esc_attr( $loaded_posts_text ) . '" data-tp_loaded_count="' . esc_attr( $tp_loaded_count_text ) . '" data-tp_loading_text="' . esc_attr( $tp_loading_text ) . '" data-page="1" data-total_page="' . esc_attr( $load_page ) . '" data-loadattr= \'' . $data_loadkey . '\'';
 					$output .= '<a role="button" tabindex="0" ' . $load_more_anchor_attr . '>' . esc_html( $settings['load_more_btn_text'] ) . '</a>';
 
 					if ( 'global' === $load_more_btn_type_switch ) {

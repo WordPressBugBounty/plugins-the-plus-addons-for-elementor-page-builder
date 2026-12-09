@@ -42,7 +42,7 @@
 					var ids=a(id).closest(".tp-page-scroll-wrapper").data("scroll-nav-id");
 					if(ids!='' && ids!=undefined){
 						a('#'+ids).find('.highlight').removeClass("highlight");
-						a('#'+ids).find('a:eq(' + parseInt(c.index) + ')').addClass("highlight");
+						a('#'+ids).find('a').eq(parseInt(c.index)).addClass("highlight");
 					}
 				},
 				afterLoad: function(origin, destination, direction){

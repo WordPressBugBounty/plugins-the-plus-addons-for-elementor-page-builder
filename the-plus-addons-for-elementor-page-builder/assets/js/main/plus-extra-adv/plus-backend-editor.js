@@ -214,7 +214,7 @@
 		}
 		/*Reveal animation*/		
 		
-		if (wid_sec.find('img.tp-lazyload').length) {
+		if (wid_sec.find('img.tp-lazyload').length && 'function' === typeof tp_lazy_load) {
 			tp_lazy_load()
 		}
 		if(wid_sec.find(".lazy-background").length){

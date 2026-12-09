@@ -7,11 +7,16 @@
 			var c = $(this);
 			var uid=c.data("id");
 			var inner_c=$('.'+uid).find(".post-inner-loop");
-			$('.'+uid+' .post-filter-data').find(".filter-category-list").on('click',function(event) {
+			var filterLinks = $('.'+uid+' .post-filter-data').find(".filter-category-list");
+			filterLinks.attr('role', 'button').each(function() {
+				$(this).attr('aria-pressed', $(this).hasClass('active') ? 'true' : 'false');
+			});
+			filterLinks.on('click',function(event) {
 				event.preventDefault();
 				var d = $(this).attr("data-filter");
 				$(this).parent().parent().find(".active").removeClass("active"),
-				$(this).addClass("active"),
+				filterLinks.attr('aria-pressed', 'false'),
+				$(this).addClass("active").attr('aria-pressed', 'true'),
 				inner_c.isotope({
 					filter: d,
 					visibleStyle: { opacity: 1 }
@@ -25,12 +30,17 @@
 			$('.list-isotope-metro .post-inner-loop').isotope('layout').isotope("reloadItems");
 		}
 	});
+	// Re-size the metro tiles once resizing stops. Running the setup on every resize event
+	// re-initialised Isotope and added another imagesLoaded listener each time.
+	var metroResizeTimer = 0;
 	$(window).on("resize", function() {
-		"use strict";
-		if ($('.list-isotope-metro').length) {
-			theplus_setup_packery_portfolio('all');	
-			$('.list-isotope-metro .post-inner-loop').isotope('layout');
-		}		
+		clearTimeout( metroResizeTimer );
+		metroResizeTimer = setTimeout(function() {
+			if ($('.list-isotope-metro').length) {
+				theplus_setup_packery_portfolio('all');
+				$('.list-isotope-metro .post-inner-loop').isotope('layout');
+			}
+		}, 150);
 	});
 })(jQuery);
 function theplus_backend_packery_portfolio(uid,metro_column,metro_style) {
@@ -165,3 +175,24 @@ function theplus_setup_packery_portfolio(packery_id) {
 				
 	});
 }
+// Space activates the filter links, which carry role="button"; Enter already works through href.
+// Guarded so it binds once when both listing scripts or the bundle load.
+( function( $ ) {
+	'use strict';
+
+	if ( window.tpaeFilterKeyNav ) {
+		return;
+	}
+	window.tpaeFilterKeyNav = true;
+
+	$( document ).on( 'keydown', '.filter-category-list[role="button"]', function( e ) {
+		if ( 32 !== e.which ) {
+			return;
+		}
+		e.preventDefault();
+		if ( e.originalEvent && e.originalEvent.repeat ) {
+			return;
+		}
+		$( this ).trigger( 'click' );
+	} );
+})( jQuery );

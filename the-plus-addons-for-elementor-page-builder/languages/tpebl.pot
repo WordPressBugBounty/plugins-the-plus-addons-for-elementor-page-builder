@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: The Plus Addons for Elementor 6.6.3\n"
+"Project-Id-Version: The Plus Addons for Elementor 6.6.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/the-plus-addons-for-elementor-page-builder\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-30T10:59:41+00:00\n"
+"POT-Creation-Date: 2026-12-07T05:28:18+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: tpebl\n"
@@ -519,54 +519,6 @@ msgstr ""
 
 #: includes/notices/class-tp-ask-review-notice.php:127
 msgid "Already Done"
-msgstr ""
-
-#: includes/notices/class-tp-cm-banner.php:164
-msgid "Skip Multiple Plugin Subscriptions. Upgrade To The Plus Addons For Elementor Pro At 40% OFF"
-msgstr ""
-
-#: includes/notices/class-tp-cm-banner.php:165
-msgid "Our Cyber Monday sale is live! Upgrade this season and get up to 40% OFF on the Pro version."
-msgstr ""
-
-#: includes/notices/class-tp-cm-banner.php:166
-msgid "Get offer"
-msgstr ""
-
-#: includes/notices/class-tp-cm-banner.php:174
-msgid "Cyber Monday 40% OFF, Upgrade To The Lifetime Unlimited Sites Plan And Save $120 Today"
-msgstr ""
-
-#: includes/notices/class-tp-cm-banner.php:175
-msgid "Upgrade now to the Lifetime plan for unlimited sites, continuous plugin updates, lifetime premium support and much more at an unbeatable price."
-msgstr ""
-
-#: includes/notices/class-tp-cm-banner.php:176
-#: build/index.js:8
-msgid "Upgrade now"
-msgstr ""
-
-#: includes/notices/class-tp-cm-banner.php:188
-msgid "1,000+ Elementor Templates"
-msgstr ""
-
-#: includes/notices/class-tp-cm-banner.php:189
-#: modules/widgets/theplus-profeatures.php:66
-#: build/index.js:3
-#: build/index.js:8
-msgid "120+ Elementor Widgets"
-msgstr ""
-
-#: includes/notices/class-tp-cm-banner.php:190
-msgid "Theme Builder for Elementor & Code Snippets"
-msgstr ""
-
-#: includes/notices/class-tp-cm-banner.php:191
-msgid "Trusted by 180K+ Users"
-msgstr ""
-
-#: includes/notices/class-tp-cm-banner.php:246
-msgid "You are not allowed to perform this action"
 msgstr ""
 
 #: includes/notices/class-tp-expired-license-notice.php:140
@@ -1374,8 +1326,8 @@ msgstr ""
 #: modules/ability/core-elementor/mcp-tools/abilities/class-layout-abilities.php:738
 #: modules/ability/core-elementor/mcp-tools/abilities/class-layout-abilities.php:834
 #: modules/ability/core-elementor/mcp-tools/abilities/class-layout-abilities.php:916
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:224
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:816
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:270
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:866
 msgid "Element not found."
 msgstr ""
 
@@ -1391,7 +1343,7 @@ msgstr ""
 #: modules/ability/core-elementor/layout-abilities.php:331
 #: modules/ability/core-elementor/mcp-tools/abilities/class-custom-code-abilities.php:275
 #: modules/ability/core-elementor/mcp-tools/abilities/class-layout-abilities.php:384
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:830
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:880
 msgid "Failed to update element settings."
 msgstr ""
 
@@ -1558,7 +1510,7 @@ msgstr ""
 #. translators: %s: parent element ID
 #: modules/ability/core-elementor/mcp-tools/abilities/class-custom-code-abilities.php:426
 #: modules/ability/core-elementor/mcp-tools/abilities/class-layout-abilities.php:194
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:396
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:446
 #, php-format
 msgid "Parent element \"%s\" not found."
 msgstr ""
@@ -1857,7 +1809,7 @@ msgid "Elementor JSON element structure to import."
 msgstr ""
 
 #: modules/ability/core-elementor/mcp-tools/abilities/class-page-abilities.php:424
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:316
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:362
 msgid "Insert position. -1 = append."
 msgstr ""
 
@@ -2248,204 +2200,208 @@ msgstr ""
 msgid "SVG failed Elementor security sanitization. Ensure it contains valid SVG markup."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:149
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:195
 msgid "Save As Template"
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:150
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:196
 msgid "Saves a page or a specific element as a reusable Elementor template."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:159
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:205
 msgid "The source post/page ID."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:163
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:209
 msgid "Specific element ID to save. Omit to save the entire page."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:167
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:443
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:213
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:493
 msgid "Template title."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:172
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:218
 msgid "Template type. Default: page."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:211
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:257
 msgid "post_id and title are required."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:294
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:340
 msgid "Apply Template"
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:295
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:341
 msgid "Applies a saved Elementor template to a page at a given position, inserting its elements with fresh IDs."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:304
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:350
 msgid "The target post/page ID."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:308
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:354
 msgid "The template post ID to apply."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:312
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:358
 msgid "Parent container ID. Empty for top-level."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:328
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:374
 msgid "Whether the page had a revision to restore from before this change."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:359
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:405
 msgid "post_id and template_id are required."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:370
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:409
+msgid "You are not allowed to apply this template."
+msgstr ""
+
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:420
 msgid "Template has no elements."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:433
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:483
 msgid "Create Theme Template"
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:434
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:484
 msgid "Creates a new Elementor Pro theme builder template (header, footer, single, archive, 404, etc.)."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:448
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:498
 msgid "Theme template type."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:474
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:524
 msgid "title and template_type are required."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:511
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:561
 msgid "Set Template Conditions"
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:512
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:562
 msgid "Sets display conditions for a theme builder template (e.g., Entire Site, specific pages, post types). A published template goes live on every page its conditions match. If another published template of the same type already claims an overlapping condition, the call is refused and lists it: get the user's approval, then repeat with confirm_conflicts true."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:521
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:571
 msgid "The template post ID."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:525
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:575
 msgid "Array of condition rules. Each is an array like [\"include\", \"general\"] for Entire Site, or [\"include\", \"singular\", \"post\"] for all posts."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:533
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:583
 msgid "Set true only after the user approved replacing the conflicting templates listed by an earlier refused call. Default false."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:544
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:594
 msgid "Published templates of the same type with overlapping conditions."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:561
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:611
 msgid "post_id and conditions are required."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:579
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:629
 msgid "Another published template of the same type already claims an overlapping condition, so only one of them would show. Nothing was changed. Ask the user whether to replace it, then repeat with confirm_conflicts true."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:682
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:732
 msgid "List Dynamic Tags"
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:683
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:733
 msgid "Lists all available Elementor Pro dynamic tags with their names, groups, and categories."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:692
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:742
 msgid "Filter by tag group (e.g., \"post\", \"site\", \"author\", \"media\", \"action\", \"woocommerce\"). Omit for all."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:716
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:766
 msgid "Dynamic tags manager not available."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:752
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:802
 msgid "Set Dynamic Tag"
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:753
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:803
 msgid "Sets a dynamic tag on a specific setting of an element. This makes the setting value dynamic (e.g., title becomes post title)."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:762
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:812
 msgid "The page/post ID."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:766
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:816
 msgid "The element ID to modify."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:770
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:820
 msgid "The setting key to make dynamic (e.g., \"title\", \"url\", \"image\")."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:774
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:824
 msgid "The dynamic tag name (e.g., \"post-title\", \"site-title\", \"post-featured-image\")."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:778
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:828
 msgid "Optional settings for the dynamic tag."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:805
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:855
 msgid "post_id, element_id, setting_key, and tag_name are required."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:847
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:897
 msgid "Create Popup"
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:848
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:898
 msgid "Creates a new Elementor Pro popup template."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:857
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:907
 msgid "Popup title."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:882
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:932
 msgid "title is required."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:916
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:966
 msgid "Set Popup Settings"
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:917
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:967
 msgid "Configures popup triggers, timing, and display conditions for an Elementor Pro popup."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:926
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:976
 msgid "The popup post ID."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:930
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:980
 msgid "Trigger settings: { \"on_page_load\": {\"enabled\": true, \"delay\": 3}, \"on_scroll\": {\"enabled\": true, \"direction\": \"down\", \"offset\": 50}, \"on_click\": {\"enabled\": true, \"times\": 1}, \"on_exit_intent\": {\"enabled\": true}, \"on_inactivity\": {\"enabled\": true, \"time\": 30} }."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:934
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:984
 msgid "Display conditions, same format as set-template-conditions."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:939
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:989
 msgid "Timing rules: { \"devices\": [\"desktop\",\"tablet\",\"mobile\"], \"show_after_x_page_views\": 0, \"show_after_x_sessions\": 0, \"show_up_to_x_times\": 0, \"url_contains\": \"\", \"url_not_contains\": \"\" }."
 msgstr ""
 
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:965
+#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:1015
 msgid "post_id is required."
 msgstr ""
 
@@ -3797,7 +3753,7 @@ msgstr ""
 #: modules/extensions/global-control/class-tp-global-scroll-animation-helper.php:39
 #: modules/extensions/global-control/class-tp-group-background.php:50
 #: modules/extensions/global-control/class-tp-group-box-shadow.php:51
-#: modules/helper-function.php:462
+#: modules/helper-function.php:479
 #: modules/widgets/tp_blockquote.php:399
 #: modules/widgets/tp_blog_listout.php:526
 #: modules/widgets/tp_blog_listout.php:1448
@@ -4306,7 +4262,7 @@ msgstr ""
 #: modules/extensions/animation/class-tpae-gsap-controller.php:477
 #: modules/extensions/global-control/class-tp-basic-global-controller.php:231
 #: modules/extensions/global-control/class-tp-text-global-controller.php:509
-#: modules/helper-function.php:645
+#: modules/helper-function.php:662
 #: modules/widgets/tp_adv_text_block.php:626
 #: modules/widgets/tp_heading_title.php:918
 #: modules/widgets/tp_heading_title.php:1332
@@ -4384,9 +4340,9 @@ msgstr ""
 #: modules/extensions/class-tpae-advanced-shadow.php:468
 #: modules/extensions/class-tpae-advanced-shadow.php:739
 #: modules/extensions/dynamic-tag/tags/text/site-current-date-time.php:85
-#: modules/helper-function.php:629
-#: modules/helper-function.php:643
-#: modules/helper-function.php:652
+#: modules/helper-function.php:646
+#: modules/helper-function.php:660
+#: modules/helper-function.php:669
 #: modules/widgets/tp_accordion.php:386
 #: modules/widgets/tp_accordion.php:427
 #: modules/widgets/tp_adv_text_block.php:350
@@ -4850,7 +4806,7 @@ msgstr ""
 #: modules/extensions/global-control/class-tp-global-box-shadow-controller.php:75
 #: modules/extensions/global-control/class-tp-global-button-style-controller.php:253
 #: modules/extensions/global-control/class-tp-global-button-style-controller.php:469
-#: modules/helper-function.php:434
+#: modules/helper-function.php:451
 #: modules/widgets/tp_hovercard.php:1584
 #: modules/widgets/tp_hovercard.php:2437
 #: modules/widgets/tp_process_steps.php:1338
@@ -4863,7 +4819,7 @@ msgstr ""
 #: modules/extensions/global-control/class-tp-global-box-shadow-controller.php:74
 #: modules/extensions/global-control/class-tp-global-button-style-controller.php:252
 #: modules/extensions/global-control/class-tp-global-button-style-controller.php:468
-#: modules/helper-function.php:435
+#: modules/helper-function.php:452
 #: modules/widgets/tp_hovercard.php:1585
 #: modules/widgets/tp_hovercard.php:2438
 #: modules/widgets/tp_process_steps.php:1339
@@ -5787,7 +5743,7 @@ msgid "Data Type"
 msgstr ""
 
 #: modules/extensions/dynamic-tag/tags/text/post-featured-image.php:84
-#: modules/helper-function.php:463
+#: modules/helper-function.php:480
 #: modules/widgets/tp_plus_form.php:414
 #: modules/widgets/tp_table.php:496
 msgid "ID"
@@ -5798,7 +5754,7 @@ msgid "Alt Text"
 msgstr ""
 
 #: modules/extensions/dynamic-tag/tags/text/post-featured-image.php:86
-#: modules/helper-function.php:465
+#: modules/helper-function.php:482
 #: modules/widgets/tp_accordion.php:167
 #: modules/widgets/tp_accordion.php:1005
 #: modules/widgets/tp_age_gate.php:277
@@ -6623,7 +6579,7 @@ msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-button-style-controller.php:179
 #: modules/extensions/global-control/class-tp-global-button-style-controller.php:395
-#: modules/helper-function.php:430
+#: modules/helper-function.php:447
 #: modules/widgets/tp_blog_listout.php:3725
 #: modules/widgets/tp_button.php:791
 #: modules/widgets/tp_button.php:1042
@@ -6649,7 +6605,7 @@ msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-button-style-controller.php:180
 #: modules/extensions/global-control/class-tp-global-button-style-controller.php:396
-#: modules/helper-function.php:432
+#: modules/helper-function.php:449
 #: modules/widgets/tp_blog_listout.php:3726
 #: modules/widgets/tp_button.php:792
 #: modules/widgets/tp_button.php:1043
@@ -6672,7 +6628,7 @@ msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-button-style-controller.php:181
 #: modules/extensions/global-control/class-tp-global-button-style-controller.php:397
-#: modules/helper-function.php:431
+#: modules/helper-function.php:448
 #: modules/widgets/tp_blog_listout.php:3727
 #: modules/widgets/tp_button.php:793
 #: modules/widgets/tp_button.php:1044
@@ -6700,7 +6656,7 @@ msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-button-style-controller.php:183
 #: modules/extensions/global-control/class-tp-global-button-style-controller.php:399
-#: modules/helper-function.php:433
+#: modules/helper-function.php:450
 #: modules/widgets/tp_blog_listout.php:3728
 #: modules/widgets/tp_button.php:794
 #: modules/widgets/tp_button.php:1045
@@ -7346,12 +7302,12 @@ msgid "My Gradient"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-gradient-color-controller.php:73
-#: modules/helper-function.php:424
+#: modules/helper-function.php:441
 msgid "Linear"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-gradient-color-controller.php:74
-#: modules/helper-function.php:425
+#: modules/helper-function.php:442
 msgid "Radial"
 msgstr ""
 
@@ -7441,268 +7397,268 @@ msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:46
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:78
-#: modules/helper-function.php:549
-#: modules/helper-function.php:580
+#: modules/helper-function.php:566
+#: modules/helper-function.php:597
 msgid "No-animation"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:47
-#: modules/helper-function.php:550
+#: modules/helper-function.php:567
 msgid "FadeIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:48
-#: modules/helper-function.php:551
+#: modules/helper-function.php:568
 msgid "FlipXIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:49
-#: modules/helper-function.php:552
+#: modules/helper-function.php:569
 msgid "FlipYIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:50
-#: modules/helper-function.php:553
+#: modules/helper-function.php:570
 msgid "FlipBounceXIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:51
-#: modules/helper-function.php:554
+#: modules/helper-function.php:571
 msgid "FlipBounceYIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:52
-#: modules/helper-function.php:555
+#: modules/helper-function.php:572
 msgid "SwoopIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:53
-#: modules/helper-function.php:556
+#: modules/helper-function.php:573
 msgid "WhirlIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:54
-#: modules/helper-function.php:557
+#: modules/helper-function.php:574
 msgid "ShrinkIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:55
-#: modules/helper-function.php:558
+#: modules/helper-function.php:575
 msgid "ExpandIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:56
-#: modules/helper-function.php:559
+#: modules/helper-function.php:576
 msgid "BounceIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:57
-#: modules/helper-function.php:560
+#: modules/helper-function.php:577
 msgid "BounceUpIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:58
-#: modules/helper-function.php:561
+#: modules/helper-function.php:578
 msgid "BounceDownIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:59
-#: modules/helper-function.php:562
+#: modules/helper-function.php:579
 msgid "BounceLeftIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:60
-#: modules/helper-function.php:563
+#: modules/helper-function.php:580
 msgid "BounceRightIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:61
-#: modules/helper-function.php:564
+#: modules/helper-function.php:581
 msgid "SlideUpIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:62
-#: modules/helper-function.php:565
+#: modules/helper-function.php:582
 msgid "SlideDownIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:63
-#: modules/helper-function.php:566
+#: modules/helper-function.php:583
 msgid "SlideLeftIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:64
-#: modules/helper-function.php:567
+#: modules/helper-function.php:584
 msgid "SlideRightIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:65
-#: modules/helper-function.php:568
+#: modules/helper-function.php:585
 msgid "SlideUpBigIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:66
-#: modules/helper-function.php:569
+#: modules/helper-function.php:586
 msgid "SlideDownBigIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:67
-#: modules/helper-function.php:570
+#: modules/helper-function.php:587
 msgid "SlideLeftBigIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:68
-#: modules/helper-function.php:571
+#: modules/helper-function.php:588
 msgid "SlideRightBigIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:69
-#: modules/helper-function.php:572
+#: modules/helper-function.php:589
 msgid "PerspectiveUpIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:70
-#: modules/helper-function.php:573
+#: modules/helper-function.php:590
 msgid "PerspectiveDownIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:71
-#: modules/helper-function.php:574
+#: modules/helper-function.php:591
 msgid "PerspectiveLeftIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:72
-#: modules/helper-function.php:575
+#: modules/helper-function.php:592
 msgid "PerspectiveRightIn"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:79
-#: modules/helper-function.php:581
+#: modules/helper-function.php:598
 msgid "FadeOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:80
-#: modules/helper-function.php:582
+#: modules/helper-function.php:599
 msgid "FlipXOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:81
-#: modules/helper-function.php:583
+#: modules/helper-function.php:600
 msgid "FlipYOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:82
-#: modules/helper-function.php:584
+#: modules/helper-function.php:601
 msgid "FlipBounceXOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:83
-#: modules/helper-function.php:585
+#: modules/helper-function.php:602
 msgid "FlipBounceYOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:84
-#: modules/helper-function.php:586
+#: modules/helper-function.php:603
 msgid "SwoopOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:85
-#: modules/helper-function.php:587
+#: modules/helper-function.php:604
 msgid "WhirlOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:86
-#: modules/helper-function.php:588
+#: modules/helper-function.php:605
 msgid "ShrinkOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:87
-#: modules/helper-function.php:589
+#: modules/helper-function.php:606
 msgid "ExpandOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:88
-#: modules/helper-function.php:590
+#: modules/helper-function.php:607
 msgid "BounceOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:89
-#: modules/helper-function.php:591
+#: modules/helper-function.php:608
 msgid "BounceUpOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:90
-#: modules/helper-function.php:592
+#: modules/helper-function.php:609
 msgid "BounceDownOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:91
-#: modules/helper-function.php:593
+#: modules/helper-function.php:610
 msgid "BounceLeftOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:92
-#: modules/helper-function.php:594
+#: modules/helper-function.php:611
 msgid "BounceRightOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:93
-#: modules/helper-function.php:595
+#: modules/helper-function.php:612
 msgid "SlideUpOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:94
-#: modules/helper-function.php:596
+#: modules/helper-function.php:613
 msgid "SlideDownOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:95
-#: modules/helper-function.php:597
+#: modules/helper-function.php:614
 msgid "SlideLeftOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:96
-#: modules/helper-function.php:598
+#: modules/helper-function.php:615
 msgid "SlideRightOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:97
-#: modules/helper-function.php:599
+#: modules/helper-function.php:616
 msgid "SlideUpBigOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:98
-#: modules/helper-function.php:600
+#: modules/helper-function.php:617
 msgid "SlideDownBigOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:99
-#: modules/helper-function.php:601
+#: modules/helper-function.php:618
 msgid "SlideLeftBigOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:100
-#: modules/helper-function.php:602
+#: modules/helper-function.php:619
 msgid "SlideRightBigOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:101
-#: modules/helper-function.php:603
+#: modules/helper-function.php:620
 msgid "PerspectiveUpOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:102
-#: modules/helper-function.php:604
+#: modules/helper-function.php:621
 msgid "PerspectiveDownOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:103
-#: modules/helper-function.php:605
+#: modules/helper-function.php:622
 msgid "PerspectiveLeftOut"
 msgstr ""
 
 #: modules/extensions/global-control/class-tp-global-scroll-animation-controller.php:104
-#: modules/helper-function.php:606
+#: modules/helper-function.php:623
 msgid "PerspectiveRightOut"
 msgstr ""
 
@@ -8280,17 +8236,17 @@ msgstr ""
 msgid "Select Template"
 msgstr ""
 
-#: modules/helper-function.php:140
+#: modules/helper-function.php:157
 #: modules/widgets/tp_navigation_menu_lite.php:909
 #: modules/widgets/tp_navigation_menu_lite.php:1123
 msgid "Select Menu"
 msgstr ""
 
-#: modules/helper-function.php:400
+#: modules/helper-function.php:417
 msgid "Add a menu"
 msgstr ""
 
-#: modules/helper-function.php:436
+#: modules/helper-function.php:453
 #: modules/widgets/tp_hovercard.php:1586
 #: modules/widgets/tp_hovercard.php:2439
 #: modules/widgets/tp_process_steps.php:1340
@@ -8298,21 +8254,21 @@ msgstr ""
 msgid "Ridge"
 msgstr ""
 
-#: modules/helper-function.php:441
+#: modules/helper-function.php:458
 #: modules/widgets/tp_testimonial_listout.php:1793
 #: modules/widgets/tp_testimonial_listout.php:2150
 #: modules/widgets/tp_testimonial_listout.php:2175
 msgid "Column 6"
 msgstr ""
 
-#: modules/helper-function.php:442
+#: modules/helper-function.php:459
 #: modules/widgets/tp_testimonial_listout.php:1791
 #: modules/widgets/tp_testimonial_listout.php:2148
 #: modules/widgets/tp_testimonial_listout.php:2173
 msgid "Column 4"
 msgstr ""
 
-#: modules/helper-function.php:443
+#: modules/helper-function.php:460
 #: modules/widgets/tp_blog_listout.php:449
 #: modules/widgets/tp_dynamic_categories.php:434
 #: modules/widgets/tp_gallery_listout.php:346
@@ -8322,21 +8278,21 @@ msgstr ""
 msgid "Column 3"
 msgstr ""
 
-#: modules/helper-function.php:444
+#: modules/helper-function.php:461
 #: modules/widgets/tp_testimonial_listout.php:1792
 #: modules/widgets/tp_testimonial_listout.php:2149
 #: modules/widgets/tp_testimonial_listout.php:2174
 msgid "Column 5"
 msgstr ""
 
-#: modules/helper-function.php:445
+#: modules/helper-function.php:462
 #: modules/widgets/tp_testimonial_listout.php:1789
 #: modules/widgets/tp_testimonial_listout.php:2146
 #: modules/widgets/tp_testimonial_listout.php:2171
 msgid "Column 2"
 msgstr ""
 
-#: modules/helper-function.php:446
+#: modules/helper-function.php:463
 #: modules/widgets/tp_carousel_anything.php:457
 #: modules/widgets/tp_testimonial_listout.php:1788
 #: modules/widgets/tp_testimonial_listout.php:2145
@@ -8344,7 +8300,7 @@ msgstr ""
 msgid "Column 1"
 msgstr ""
 
-#: modules/helper-function.php:464
+#: modules/helper-function.php:481
 #: modules/widgets/tp_blockquote.php:172
 #: modules/widgets/tp_blockquote.php:679
 #: modules/widgets/tp_post_comment.php:1033
@@ -8352,52 +8308,52 @@ msgstr ""
 msgid "Author"
 msgstr ""
 
-#: modules/helper-function.php:466
+#: modules/helper-function.php:483
 msgid "Name (slug)"
 msgstr ""
 
-#: modules/helper-function.php:467
+#: modules/helper-function.php:484
 #: modules/widgets/tp_plus_form.php:158
 #: modules/widgets/tp_post_meta.php:121
 msgid "Date"
 msgstr ""
 
-#: modules/helper-function.php:468
+#: modules/helper-function.php:485
 msgid "Modified"
 msgstr ""
 
-#: modules/helper-function.php:469
+#: modules/helper-function.php:486
 msgid "Random"
 msgstr ""
 
-#: modules/helper-function.php:470
+#: modules/helper-function.php:487
 #: modules/widgets/tp_post_comment.php:192
 #: modules/widgets/tp_social_embed.php:564
 msgid "Comment Count"
 msgstr ""
 
-#: modules/helper-function.php:471
+#: modules/helper-function.php:488
 msgid "Default Menu Order"
 msgstr ""
 
-#: modules/helper-function.php:477
+#: modules/helper-function.php:494
 msgid "Descending"
 msgstr ""
 
-#: modules/helper-function.php:478
+#: modules/helper-function.php:495
 msgid "Ascending"
 msgstr ""
 
-#: modules/helper-function.php:521
-#: modules/helper-function.php:634
+#: modules/helper-function.php:538
+#: modules/helper-function.php:651
 #: modules/widgets/tp_hovercard.php:1494
 #: modules/widgets/tp_social_icon.php:582
 #: modules/widgets/tp_video_player.php:1083
 msgid "Center Center"
 msgstr ""
 
-#: modules/helper-function.php:522
-#: modules/helper-function.php:633
+#: modules/helper-function.php:539
+#: modules/helper-function.php:650
 #: modules/widgets/tp_adv_text_block.php:474
 #: modules/widgets/tp_heading_title.php:766
 #: modules/widgets/tp_heading_title.php:1180
@@ -8407,8 +8363,8 @@ msgstr ""
 msgid "Center Left"
 msgstr ""
 
-#: modules/helper-function.php:523
-#: modules/helper-function.php:635
+#: modules/helper-function.php:540
+#: modules/helper-function.php:652
 #: modules/widgets/tp_adv_text_block.php:476
 #: modules/widgets/tp_heading_title.php:768
 #: modules/widgets/tp_heading_title.php:1182
@@ -8418,8 +8374,8 @@ msgstr ""
 msgid "Center Right"
 msgstr ""
 
-#: modules/helper-function.php:524
-#: modules/helper-function.php:631
+#: modules/helper-function.php:541
+#: modules/helper-function.php:648
 #: modules/widgets/tp_adv_text_block.php:472
 #: modules/widgets/tp_heading_title.php:764
 #: modules/widgets/tp_heading_title.php:1178
@@ -8429,8 +8385,8 @@ msgstr ""
 msgid "Top Center"
 msgstr ""
 
-#: modules/helper-function.php:525
-#: modules/helper-function.php:630
+#: modules/helper-function.php:542
+#: modules/helper-function.php:647
 #: modules/widgets/tp_adv_text_block.php:471
 #: modules/widgets/tp_heading_title.php:763
 #: modules/widgets/tp_heading_title.php:1177
@@ -8442,8 +8398,8 @@ msgstr ""
 msgid "Top Left"
 msgstr ""
 
-#: modules/helper-function.php:526
-#: modules/helper-function.php:632
+#: modules/helper-function.php:543
+#: modules/helper-function.php:649
 #: modules/widgets/tp_adv_text_block.php:473
 #: modules/widgets/tp_heading_title.php:765
 #: modules/widgets/tp_heading_title.php:1179
@@ -8455,8 +8411,8 @@ msgstr ""
 msgid "Top Right"
 msgstr ""
 
-#: modules/helper-function.php:527
-#: modules/helper-function.php:637
+#: modules/helper-function.php:544
+#: modules/helper-function.php:654
 #: modules/widgets/tp_adv_text_block.php:478
 #: modules/widgets/tp_heading_title.php:770
 #: modules/widgets/tp_heading_title.php:1184
@@ -8466,8 +8422,8 @@ msgstr ""
 msgid "Bottom Center"
 msgstr ""
 
-#: modules/helper-function.php:528
-#: modules/helper-function.php:636
+#: modules/helper-function.php:545
+#: modules/helper-function.php:653
 #: modules/widgets/tp_adv_text_block.php:477
 #: modules/widgets/tp_cookie_notice.php:359
 #: modules/widgets/tp_heading_title.php:769
@@ -8480,8 +8436,8 @@ msgstr ""
 msgid "Bottom Left"
 msgstr ""
 
-#: modules/helper-function.php:529
-#: modules/helper-function.php:638
+#: modules/helper-function.php:546
+#: modules/helper-function.php:655
 #: modules/widgets/tp_adv_text_block.php:479
 #: modules/widgets/tp_cookie_notice.php:360
 #: modules/widgets/tp_heading_title.php:771
@@ -8494,47 +8450,47 @@ msgstr ""
 msgid "Bottom Right"
 msgstr ""
 
-#: modules/helper-function.php:535
+#: modules/helper-function.php:552
 msgid "Select Hover Effect"
 msgstr ""
 
-#: modules/helper-function.php:536
+#: modules/helper-function.php:553
 msgid "Grow (PRO)"
 msgstr ""
 
-#: modules/helper-function.php:537
+#: modules/helper-function.php:554
 msgid "Push"
 msgstr ""
 
-#: modules/helper-function.php:538
+#: modules/helper-function.php:555
 msgid "Bounce In (PRO)"
 msgstr ""
 
-#: modules/helper-function.php:539
+#: modules/helper-function.php:556
 msgid "Float (PRO)"
 msgstr ""
 
-#: modules/helper-function.php:540
+#: modules/helper-function.php:557
 msgid "Wobble Horizontal (PRO)"
 msgstr ""
 
-#: modules/helper-function.php:541
+#: modules/helper-function.php:558
 msgid "Wobble Vertical (PRO)"
 msgstr ""
 
-#: modules/helper-function.php:542
+#: modules/helper-function.php:559
 msgid "Float Shadow (PRO)"
 msgstr ""
 
-#: modules/helper-function.php:543
+#: modules/helper-function.php:560
 msgid "Grow Shadow (PRO)"
 msgstr ""
 
-#: modules/helper-function.php:544
+#: modules/helper-function.php:561
 msgid "Shadow Radial (PRO)"
 msgstr ""
 
-#: modules/helper-function.php:612
+#: modules/helper-function.php:629
 #: modules/widgets/tp_hovercard.php:143
 #: modules/widgets/tp_hovercard.php:211
 #: modules/widgets/tp_post_title.php:212
@@ -8542,7 +8498,7 @@ msgstr ""
 msgid "H1"
 msgstr ""
 
-#: modules/helper-function.php:613
+#: modules/helper-function.php:630
 #: modules/widgets/tp_hovercard.php:144
 #: modules/widgets/tp_hovercard.php:212
 #: modules/widgets/tp_post_title.php:213
@@ -8550,7 +8506,7 @@ msgstr ""
 msgid "H2"
 msgstr ""
 
-#: modules/helper-function.php:614
+#: modules/helper-function.php:631
 #: modules/widgets/tp_hovercard.php:145
 #: modules/widgets/tp_hovercard.php:213
 #: modules/widgets/tp_post_title.php:214
@@ -8558,7 +8514,7 @@ msgstr ""
 msgid "H3"
 msgstr ""
 
-#: modules/helper-function.php:615
+#: modules/helper-function.php:632
 #: modules/widgets/tp_hovercard.php:146
 #: modules/widgets/tp_hovercard.php:214
 #: modules/widgets/tp_post_title.php:215
@@ -8566,7 +8522,7 @@ msgstr ""
 msgid "H4"
 msgstr ""
 
-#: modules/helper-function.php:616
+#: modules/helper-function.php:633
 #: modules/widgets/tp_hovercard.php:147
 #: modules/widgets/tp_hovercard.php:215
 #: modules/widgets/tp_post_title.php:216
@@ -8574,7 +8530,7 @@ msgstr ""
 msgid "H5"
 msgstr ""
 
-#: modules/helper-function.php:617
+#: modules/helper-function.php:634
 #: modules/widgets/tp_hovercard.php:148
 #: modules/widgets/tp_hovercard.php:216
 #: modules/widgets/tp_post_title.php:217
@@ -8582,38 +8538,38 @@ msgstr ""
 msgid "H6"
 msgstr ""
 
-#: modules/helper-function.php:618
+#: modules/helper-function.php:635
 msgid "div"
 msgstr ""
 
-#: modules/helper-function.php:619
+#: modules/helper-function.php:636
 #: modules/widgets/tp_hovercard.php:149
 #: modules/widgets/tp_hovercard.php:217
 msgid "p"
 msgstr ""
 
-#: modules/helper-function.php:622
+#: modules/helper-function.php:639
 #: modules/widgets/tp_hovercard.php:150
 #: modules/widgets/tp_hovercard.php:218
 msgid "a"
 msgstr ""
 
-#: modules/helper-function.php:644
+#: modules/helper-function.php:661
 #: modules/widgets/tp_hovercard.php:1537
 msgid "No-repeat"
 msgstr ""
 
-#: modules/helper-function.php:646
+#: modules/helper-function.php:663
 #: modules/widgets/tp_hovercard.php:1539
 msgid "Repeat-x"
 msgstr ""
 
-#: modules/helper-function.php:647
+#: modules/helper-function.php:664
 #: modules/widgets/tp_hovercard.php:1540
 msgid "Repeat-y"
 msgstr ""
 
-#: modules/helper-function.php:653
+#: modules/helper-function.php:670
 #: modules/widgets/tp_hovercard.php:607
 #: modules/widgets/tp_hovercard.php:646
 #: modules/widgets/tp_hovercard.php:685
@@ -8622,12 +8578,12 @@ msgstr ""
 msgid "Auto"
 msgstr ""
 
-#: modules/helper-function.php:654
+#: modules/helper-function.php:671
 #: modules/widgets/tp_hovercard.php:1560
 msgid "Cover"
 msgstr ""
 
-#: modules/helper-function.php:655
+#: modules/helper-function.php:672
 #: modules/widgets/tp_hovercard.php:1561
 msgid "Contain"
 msgstr ""
@@ -9281,6 +9237,12 @@ msgstr ""
 
 #: modules/widgets/theplus-profeatures.php:46
 msgid "Go limitless with the premium version of The Plus Addons for Elementor to unlock more features and create unique websites."
+msgstr ""
+
+#: modules/widgets/theplus-profeatures.php:66
+#: build/index.js:3
+#: build/index.js:8
+msgid "120+ Elementor Widgets"
 msgstr ""
 
 #: modules/widgets/theplus-profeatures.php:67
@@ -13505,7 +13467,13 @@ msgstr ""
 msgid "Please enter values in both HTML & CSS to enable the Smart Loop Builder feature."
 msgstr ""
 
-#: modules/widgets/tp_blog_listout.php:4523
+#. translators: %d: number of posts just added to the listing, read out by screen readers.
+#: modules/widgets/tp_blog_listout.php:4458
+#, php-format
+msgid "More posts loaded: %d."
+msgstr ""
+
+#: modules/widgets/tp_blog_listout.php:4529
 #: modules/widgets/tp_dynamic_categories.php:2508
 #: modules/widgets/tp_gallery_listout.php:1414
 #: modules/widgets/tp_switcher.php:1782
@@ -14937,8 +14905,8 @@ msgstr ""
 msgid "Cookie Notice is hidden in the editor. Turn on \"Show In Editor\" in the Behavior section to preview it."
 msgstr ""
 
-#: modules/widgets/tp_cookie_notice.php:855
-#: modules/widgets/tp_cookie_notice.php:866
+#: modules/widgets/tp_cookie_notice.php:859
+#: modules/widgets/tp_cookie_notice.php:870
 msgid "Cookie notice"
 msgstr ""
 
@@ -19119,18 +19087,18 @@ msgid "Button Typography"
 msgstr ""
 
 #. Translators: %1$s is replaced with the opening <a> tag, and %2$s is replaced with the closing </a> tag.
-#: modules/widgets/tp_post_comment.php:1485
+#: modules/widgets/tp_post_comment.php:1496
 #, php-format
 msgid "You must be %1$slogged in%2$s to post a comment."
 msgstr ""
 
 #. Translators: %1$s is replaced with the user's display name, %2$s is replaced with the opening <a> tag for the user profile link, %3$s is replaced with the closing </a> tag for the user profile link, %4$s is replaced with the opening <a> tag for the logout link, and %5$s is replaced with the closing </a> tag for the logout link.
-#: modules/widgets/tp_post_comment.php:1493
+#: modules/widgets/tp_post_comment.php:1504
 #, php-format
 msgid "Logged in as %1$s%2$s. %3$sLog out?%4$s"
 msgstr ""
 
-#: modules/widgets/tp_post_comment.php:1497
+#: modules/widgets/tp_post_comment.php:1508
 msgid "Log out of this account"
 msgstr ""
 
@@ -26536,6 +26504,10 @@ msgid "Use code"
 msgstr ""
 
 #: build/index.js:8
+msgid "Upgrade now"
+msgstr ""
+
+#: build/index.js:8
 msgid "See every widget"
 msgstr ""
 
@@ -26763,8 +26735,4 @@ msgstr ""
 #: modules/widget-promotion/tp-widgets-show/tp-widgets-show.js:232
 #: modules/widget-promotion/tp-widgets-show/tp-widgets-show.js:238
 msgid "Active Widget"
-msgstr ""
-
-#: modules/ability/core-elementor/mcp-tools/abilities/class-template-abilities.php:409
-msgid "You are not allowed to apply this template."
 msgstr ""

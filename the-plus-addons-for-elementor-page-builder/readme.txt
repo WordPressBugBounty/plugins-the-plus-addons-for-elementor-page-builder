@@ -2,9 +2,9 @@
 Contributors: posimyththemes, parthh2510, sandip111, sagarpatel124
 Tags: elementor addons, elementor templates, mega menu, woocommerce, elementor widgets
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 6.6.3
+Stable tag: 6.6.4
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -561,6 +561,23 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 12. Unique 22+ Elementor Extensions
 
 == Changelog ==
+
+= 6.6.4 =
+Update : Compatibility : Tested up to WordPress 7.2
+Improvement : Security hardening
+Improvement : Blog Listing : Filters, Load More and Lazy Load are faster, especially when the window is resized
+Improvement : Blog Listing : Filter links work with the keyboard and announce the active filter to screen readers
+Improvement : Blog Listing : Screen readers now announce how many posts Load More and Lazy Load added
+Fix : Blog Listing and Testimonials : Grid, masonry and metro layouts no longer output a broken direction attribute
+Fix : Blog Listing : Clicking Load More quickly several times no longer loads duplicate posts
+Fix : Blog Listing : Lazy Load keeps loading while the trigger is still in view
+Fix : Blog Listing : Several listings on one page no longer share the same ID
+Fix : Switcher : The Elementor editor now loads the latest Switcher script
+Fix : Compatibility : Text animations no longer stop WordPress audio and video players from loading
+Fix : Editor : Placeholder images no longer show a script error when Lazy Load is not loaded
+Fix : Compatibility : Number Counter, Progress Bar, Scroll Navigation, Page Scroll, Pricing Table and Stylist List work with jQuery 4
+Fix : Compatibility : Carousels and lightboxes work with jQuery 4
+Fix : Minor Bug Fixes & Performance Improvements
 
 = 6.6.3 =
 Security : Carousel : Fixed a stored cross-site scripting issue reported by Patchstack

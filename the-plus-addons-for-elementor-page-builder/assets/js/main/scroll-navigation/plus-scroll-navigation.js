@@ -4,7 +4,7 @@
 		var scroll_nav = $scope.find('.theplus-scroll-navigation');
 		if(scroll_nav.length > 0 ){
 			if(scroll_nav.data("pagescroll") =='yes'){
-				scroll_nav.find(".theplus-scroll-navigation__item:eq(0)").addClass("highlight");
+				scroll_nav.find(".theplus-scroll-navigation__item").first().addClass("highlight");
 				$(".theplus-scroll-navigation__item").on('click',function(e){
 					e.preventDefault();
 					if(!$(this).hasClass("highlight")){

@@ -7,7 +7,7 @@
 			var default_load =$target.find(".read-more-options").data("default-load");
 			var $ul_listing =$target.find(".pricing-content-wrap.listing-content.style-1 .plus-icon-list-items");
 			$ul_listing.each(function(){				   
-			   $(this).find("li:gt("+default_load+")").hide();
+			   $(this).find("li").slice(parseInt(default_load,10)+1).hide();
 			});
 			$read_more.on("click", function(e){
 				e.preventDefault();
@@ -17,7 +17,7 @@
 				   a.parent(".pricing-content-wrap.listing-content").find(".plus-icon-list-items li").show();
 				   a.text($less_text).addClass("less").removeClass("more");
 				}else if(a.hasClass("less")){
-				   a.parent(".pricing-content-wrap.listing-content").find(".plus-icon-list-items li:gt("+default_load+")").hide();
+				   a.parent(".pricing-content-wrap.listing-content").find(".plus-icon-list-items li").slice(parseInt(default_load,10)+1).hide();
 				   a.text($more_text).addClass("more").removeClass("less");
 				}
 			});

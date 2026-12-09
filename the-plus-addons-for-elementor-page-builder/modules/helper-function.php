@@ -96,30 +96,47 @@ function tp_sanitize_js_input( $input ) {
 	$input = (string) $input;
 
 	/*
-	 * Decode entities before stripping. Callers print the result into data-*
-	 * attributes that JS reads back (entity-decoded) and inserts as HTML, so an
-	 * entity-encoded "&lt;img onerror&#61;...&gt;" used to slip past every check
-	 * below and come back to life in the browser. Loop until stable to undo
-	 * nested encoding; every decode that changes the string shortens it.
+	 * Run the whole pass until it changes nothing. A single pass let a payload
+	 * rebuild itself around the piece it removed ("javajavascript:script:",
+	 * "<scr<script>ipt>"). Every pass that changes the string shortens it, so
+	 * the loop ends; the cap is only a guard.
 	 */
-	$input = tp_decode_all_entities( $input );
+	$passes = 0;
+	do {
+		$previous = $input;
 
-    // Remove complete iframe tags with or without content
-    $input = preg_replace( '/<iframe[^>]*>.*?<\/iframe>/is', '', $input );
+		/*
+		 * Decode entities before stripping. Callers print the result into data-*
+		 * attributes that JS reads back (entity-decoded) and inserts as HTML, so an
+		 * entity-encoded "&lt;img onerror&#61;...&gt;" used to slip past every check
+		 * below and come back to life in the browser.
+		 */
+		$input = tp_decode_all_entities( $input );
 
-    // Remove incomplete iframe tags
-    $input = preg_replace( '/<iframe[^>]*\/?>/is', '', $input );
+		// Remove complete iframe tags with or without content.
+		$input = preg_replace( '/<iframe[^>]*>.*?<\/iframe>/is', '', $input );
 
-    // Remove JavaScript pseudo-protocols (like javascript:)
-    $input = preg_replace( '/javascript\s*:/i', '', $input );
+		// Remove incomplete iframe tags.
+		$input = preg_replace( '/<iframe[^>]*\/?>/is', '', $input );
 
-    // Remove JavaScript event handlers (like onload, onclick, etc.)
-    $input = preg_replace( '/\s*on\w+\s*=\s*(".*?"|\'.*?\'|[^>\s]+)/is', '', $input );
+		// Remove javascript: URLs. Browsers ignore tabs, line breaks and control characters inside the scheme.
+		$input = preg_replace( '/j[\x00-\x20]*a[\x00-\x20]*v[\x00-\x20]*a[\x00-\x20]*s[\x00-\x20]*c[\x00-\x20]*r[\x00-\x20]*i[\x00-\x20]*p[\x00-\x20]*t[\x00-\x20]*:/i', '', $input );
 
-    // Ensure input is not overly stripped by handling invalid tags carefully
-    $input = wp_strip_all_tags( $input );
+		// Remove JavaScript event handlers (like onload, onclick, etc.).
+		$input = preg_replace( '/\s*on\w+\s*=\s*(".*?"|\'.*?\'|[^>\s]+)/is', '', $input );
 
-    return trim( $input ); // Return the sanitized input, trimmed of whitespace
+		// Strip every remaining tag, including script and style contents.
+		$input = wp_strip_all_tags( $input );
+
+		++$passes;
+	} while ( $input !== $previous && $passes < 10 );
+
+	// Still changing after the cap: treat it as hostile rather than return a half-cleaned value.
+	if ( $input !== $previous ) {
+		return '';
+	}
+
+	return trim( $input );
 }
 
 /**
